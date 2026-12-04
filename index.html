@@ -2018,7 +2018,7 @@ border: 1px solid rgba(255, 255, 255, 0.1);
 
     <div class="projects-showcase">
 
-    <!-- ============ PROJECT 1: PeoplePulse AI =========== -->
+  
 
 <!-- ============ PROJECT 1: PEOPLEPULSE AI ============ -->
 <article class="project-showcase-card featured scroll-reveal">
@@ -2406,7 +2406,7 @@ border: 1px solid rgba(255, 255, 255, 0.1);
     <!-- PROJECT LINKS -->
     <div class="project-links">
 
-        <a href="https://peoplepulse-byqimhk6pfbh7ymrygd5bh.streamlit.app/"
+        <a href="https://peoplepulse-ai-mm5ezapp6azx9vfbpyktrk7.streamlit.app/"
            target="_blank"
            rel="noopener noreferrer"
            class="project-link primary">
@@ -2805,27 +2805,38 @@ border: 1px solid rgba(255, 255, 255, 0.1);
 
        
 <!-- ============ PROJECT 3: Enterprise Sales Intelligence Platform ============ -->
+
+<!-- ============ PROJECT 3: ENTERPRISE SALES INTELLIGENCE PLATFORM ============ -->
 <article class="project-showcase-card featured scroll-reveal">
 
     <div class="ps-badges">
-        <span class="ps-badge ps-badge-featured">📊 Featured Project</span>
-        <span class="ps-badge ps-badge-enterprise">Enterprise Analytics Platform</span>
+        <span class="ps-badge ps-badge-featured">⭐ Featured Project</span>
+        <span class="ps-badge ps-badge-enterprise">Enterprise Data Intelligence</span>
+        <span class="ps-badge ps-badge-enterprise">Data Science + BI</span>
     </div>
 
     <h3 class="ps-title">Enterprise Sales Intelligence Platform</h3>
-    <p class="ps-subtitle">AI-Powered Sales Analytics, BI &amp; Machine Learning Platform</p>
 
-    <p class="ps-pitch">
-        Full-stack enterprise analytics platform built on a 128,000+ row relational sales database,
-        combining SQL-based business intelligence, interactive dashboards, live machine learning,
-        customer analytics, forecasting, anomaly detection, product recommendations, natural-language
-        querying, and automated PDF/Excel reporting in a single Streamlit application.
+    <p class="ps-subtitle">
+        End-to-End Sales Analytics, Business Intelligence &amp; Applied Machine Learning
     </p>
 
+    <p class="ps-pitch">
+        An end-to-end sales intelligence application built around a relational database
+        containing 128,102 sales records. It combines advanced SQL-driven business
+        intelligence, interactive executive dashboards, customer analytics, forecasting,
+        churn prediction, segmentation, anomaly detection, product recommendations,
+        natural-language business querying, and automated reporting in one modular
+        Streamlit platform.
+    </p>
+
+
+    <!-- PROJECT METRICS -->
     <div class="ps-metrics">
+
         <div class="ps-metric">
             <div class="ps-metric-value">128K+</div>
-            <div class="ps-metric-label">Sales Rows</div>
+            <div class="ps-metric-label">Sales Records</div>
         </div>
 
         <div class="ps-metric">
@@ -2835,167 +2846,225 @@ border: 1px solid rgba(255, 255, 255, 0.1);
 
         <div class="ps-metric">
             <div class="ps-metric-value">5</div>
-            <div class="ps-metric-label">ML Modules</div>
+            <div class="ps-metric-label">ML Workflows</div>
         </div>
 
         <div class="ps-metric">
-            <div class="ps-metric-value">3</div>
-            <div class="ps-metric-label">User Roles</div>
+            <div class="ps-metric-value">82K</div>
+            <div class="ps-metric-label">Distinct Orders</div>
         </div>
 
         <div class="ps-metric">
-            <div class="ps-metric-value">100%</div>
-            <div class="ps-metric-label">Live Data Queries</div>
+            <div class="ps-metric-value">8K</div>
+            <div class="ps-metric-label">Customer Dimension</div>
         </div>
+
     </div>
 
 
+    <!-- BUSINESS PROBLEM -->
     <div class="ps-section">
-        <h4 class="ps-section-title">🎯 Problem Statement</h4>
+        <h4 class="ps-section-title">🎯 Business Problem</h4>
 
         <p class="ps-text">
-            Enterprise sales organizations generate large volumes of transactional data across
-            customers, products, regions, sales channels, and time periods. However, decision-makers
-            often rely on disconnected spreadsheets, static reports, and manually prepared dashboards
-            that make it difficult to understand current performance or identify emerging risks.
+            Sales organizations generate substantial volumes of transactional data
+            across customers, products, regions, sales channels, campaigns, and time
+            periods. However, fragmented reporting systems and disconnected spreadsheets
+            can make it difficult to understand business performance, identify
+            underperforming segments, and recognize emerging customer or operational risks.
         </p>
 
         <p class="ps-text">
-            The challenge was to build a single analytical platform that could act as a reliable source
-            of truth for executives, analysts, and business users while supporting both descriptive
-            analytics and predictive workflows. The system needed to answer questions such as which
-            products and regions are driving revenue, which customers are at risk of churn, where
-            anomalies are occurring, how sales may evolve over future periods, and which products
-            could be recommended for cross-selling.
+            The challenge was to develop a unified analytical platform that supports
+            executive decision-making and analyst-level investigation while also
+            introducing predictive capabilities.
+        </p>
+
+        <p class="ps-text">
+            The platform addresses practical business questions: Which products and
+            regions contribute most to revenue and profit? Which customers show signs
+            of churn? How are sales expected to evolve? Where are unusual transactional
+            patterns appearing? Which products could support cross-selling opportunities?
         </p>
     </div>
 
 
+    <!-- SOLUTION -->
     <div class="ps-section">
-        <h4 class="ps-section-title">💡 Solution</h4>
+        <h4 class="ps-section-title">💡 Solution &amp; Approach</h4>
 
         <p class="ps-text">
-            I designed and developed a modular enterprise sales intelligence platform around a
-            relational SQLite star schema containing more than 128,000 sales records. SQLAlchemy
-            provides the database access layer, while reusable cached queries expose a consistent
-            analytical view to the application.
+            Designed and developed a modular sales intelligence platform using a
+            dimensional relational database with dedicated fact and dimension tables.
+            SQLAlchemy provides centralized database access, while reusable and cached
+            query utilities supply consistent analytical data to the application.
         </p>
 
         <p class="ps-text">
-            The platform combines executive KPI reporting, sales trend analysis, customer segmentation,
-            product and regional analytics, forecasting, churn prediction, anomaly detection, and
-            recommendation workflows. Every dashboard metric is calculated from the underlying database
-            at request time rather than relying on hardcoded presentation values.
+            The solution integrates descriptive analytics, diagnostic investigation,
+            predictive machine learning, and business-facing reporting. Instead of
+            treating dashboards and ML models as separate demonstrations, the platform
+            connects analytical outputs to practical sales and customer decision workflows.
         </p>
 
         <p class="ps-text">
-            Five machine learning workflows are integrated directly into the application: seasonal
-            sales forecasting, RFM-based K-Means customer segmentation, leakage-aware Random Forest
-            churn prediction, multivariate Isolation Forest anomaly detection, and item-based product
-            recommendations. The system also includes a rule-based natural-language insight layer and
-            a natural-language query interface for converting supported business questions into
-            analytical queries.
+            Five reusable machine learning workflows cover sales forecasting,
+            customer segmentation, churn prediction, anomaly detection, and
+            item-based product recommendations.
         </p>
 
         <p class="ps-text">
-            The application was engineered as a complete business-facing product with authentication,
-            role-aware navigation, centralized filtering, dark/light themes, structured logging,
-            error handling, caching, automated exports, and documented security limitations.
+            The application also includes centralized filtering, role-aware navigation,
+            interactive visualizations, structured logging, caching, and downloadable
+            business reports.
+        </p>
     </div>
 
 
+    <!-- KEY FEATURES -->
     <div class="ps-section">
-        <h4 class="ps-section-title">✅ Key Features</h4>
+        <h4 class="ps-section-title">🚀 Key Platform Capabilities</h4>
 
         <div class="ps-features-grid">
 
             <div class="ps-feature">
                 <span class="ps-feature-check">✓</span>
-                128,000+ row relational sales database
+                Relational sales database with 128K+ fact records
             </div>
 
             <div class="ps-feature">
                 <span class="ps-feature-check">✓</span>
-                Star-schema data modeling
+                Dimensional star-schema data modeling
             </div>
 
             <div class="ps-feature">
                 <span class="ps-feature-check">✓</span>
-                Live SQL-driven business intelligence
+                Centralized SQL query and data-access layer
             </div>
 
             <div class="ps-feature">
                 <span class="ps-feature-check">✓</span>
-                Executive KPI and sales dashboards
+                Executive KPI and sales performance dashboards
             </div>
 
             <div class="ps-feature">
                 <span class="ps-feature-check">✓</span>
-                RFM customer segmentation with K-Means
+                Customer RFM segmentation and profiling
             </div>
 
             <div class="ps-feature">
                 <span class="ps-feature-check">✓</span>
-                Leakage-aware churn prediction
+                Predictive customer churn analysis
             </div>
 
             <div class="ps-feature">
                 <span class="ps-feature-check">✓</span>
-                Multivariate anomaly detection
+                Sales forecasting and trend analysis
             </div>
 
             <div class="ps-feature">
                 <span class="ps-feature-check">✓</span>
-                Sales forecasting with scikit-learn
+                Multivariate transactional anomaly detection
             </div>
 
             <div class="ps-feature">
                 <span class="ps-feature-check">✓</span>
-                Item-based product recommendations
+                Item-based product recommendation engine
             </div>
 
             <div class="ps-feature">
                 <span class="ps-feature-check">✓</span>
-                Natural-language business querying
+                Natural-language business query interface
             </div>
 
             <div class="ps-feature">
                 <span class="ps-feature-check">✓</span>
-                Automated AI-generated executive insights
+                Automated natural-language business insights
             </div>
 
             <div class="ps-feature">
                 <span class="ps-feature-check">✓</span>
-                PDF, Excel, and CSV reporting
+                PDF, Excel and CSV reporting
             </div>
 
             <div class="ps-feature">
                 <span class="ps-feature-check">✓</span>
-                Session-based authentication
+                Centralized filtering and interactive exploration
             </div>
 
             <div class="ps-feature">
                 <span class="ps-feature-check">✓</span>
-                Role-aware application navigation
+                Administrator, Analyst and Viewer role concepts
             </div>
 
             <div class="ps-feature">
                 <span class="ps-feature-check">✓</span>
-                Dark/light enterprise UI
+                Modular application with reusable analytics components
             </div>
 
         </div>
     </div>
 
 
+    <!-- DATA ANALYTICS -->
     <div class="ps-section">
-        <h4 class="ps-section-title">🔬 Analytics &amp; ML Pipeline</h4>
+        <h4 class="ps-section-title">📊 Data Analytics &amp; Business Intelligence</h4>
+
+        <p class="ps-text">
+            The analytics layer transforms transactional records into business
+            performance indicators and actionable analytical views.
+        </p>
+
+        <ul class="ps-impact-list">
+
+            <li>
+                <strong>Executive Analytics:</strong> Revenue, profit, sales trends,
+                business performance and consolidated KPI monitoring.
+            </li>
+
+            <li>
+                <strong>Sales Performance:</strong> Monthly, quarterly and yearly
+                analysis, channel mix, discounts, profitability and salesperson rankings.
+            </li>
+
+            <li>
+                <strong>Customer Intelligence:</strong> Customer contribution,
+                RFM segmentation, revenue concentration and Pareto analysis.
+            </li>
+
+            <li>
+                <strong>Product Intelligence:</strong> Product performance,
+                category scorecards, ABC classification and profitability analysis.
+            </li>
+
+            <li>
+                <strong>Regional Intelligence:</strong> Geographic comparisons
+                across country, state, city and regional dimensions.
+            </li>
+
+            <li>
+                <strong>Inventory &amp; Targets:</strong> Inventory and sales-target
+                data are represented in the relational model for operational analysis.
+            </li>
+
+            <li>
+                <strong>Decision Support:</strong> Analytical summaries translate
+                business metrics into understandable findings for stakeholders.
+            </li>
+
+        </ul>
+    </div>
+
+
+    <!-- DATA SCIENCE PIPELINE -->
+    <div class="ps-section">
+        <h4 class="ps-section-title">🔬 Data Science &amp; Analytics Workflow</h4>
 
         <div class="ps-pipeline">
 
             <span class="ps-pipeline-step">
                 <span class="ps-pipeline-num">1</span>
-                Relational Data Model
+                Relational Data
             </span>
 
             <span class="ps-pipeline-step">
@@ -3020,293 +3089,345 @@ border: 1px solid rgba(255, 255, 255, 0.1);
 
             <span class="ps-pipeline-step">
                 <span class="ps-pipeline-num">6</span>
-                Customer Segmentation
+                Feature Engineering
             </span>
 
             <span class="ps-pipeline-step">
                 <span class="ps-pipeline-num">7</span>
-                Churn Prediction
+                Model Development
             </span>
 
             <span class="ps-pipeline-step">
                 <span class="ps-pipeline-num">8</span>
-                Forecasting
+                Model Evaluation
             </span>
 
             <span class="ps-pipeline-step">
                 <span class="ps-pipeline-num">9</span>
-                Anomaly Detection
+                Analytical Insights
             </span>
 
             <span class="ps-pipeline-step">
                 <span class="ps-pipeline-num">10</span>
-                Decision Support
+                Business Decisions
             </span>
 
         </div>
     </div>
 
 
+    <!-- MACHINE LEARNING -->
     <div class="ps-section">
-        <h4 class="ps-section-title">🤖 Machine Learning Components</h4>
+        <h4 class="ps-section-title">🤖 Applied Machine Learning</h4>
 
         <div class="ps-features-grid">
 
             <div class="ps-feature">
                 <span class="ps-feature-check">✓</span>
-                <strong>Sales Forecasting</strong> — Linear Regression with seasonal features
+                <strong>Sales Forecasting</strong> — Linear Regression with
+                trend and seasonal features.
             </div>
 
             <div class="ps-feature">
                 <span class="ps-feature-check">✓</span>
-                <strong>Customer Segmentation</strong> — RFM analysis + K-Means clustering
+                <strong>Customer Segmentation</strong> — Recency, Frequency,
+                Monetary analysis with K-Means clustering.
             </div>
 
             <div class="ps-feature">
                 <span class="ps-feature-check">✓</span>
-                <strong>Churn Prediction</strong> — Random Forest with leakage-free time split
+                <strong>Churn Prediction</strong> — Random Forest classification
+                using temporally constructed customer features and labels.
             </div>
 
             <div class="ps-feature">
                 <span class="ps-feature-check">✓</span>
-                <strong>Anomaly Detection</strong> — multivariate Isolation Forest
+                <strong>Anomaly Detection</strong> — Isolation Forest for
+                identifying unusual multivariate transactional patterns.
             </div>
 
             <div class="ps-feature">
                 <span class="ps-feature-check">✓</span>
-                <strong>Product Recommendations</strong> — item-based collaborative filtering
+                <strong>Product Recommendations</strong> — Item-based
+                collaborative filtering using product co-occurrence and similarity.
             </div>
 
             <div class="ps-feature">
                 <span class="ps-feature-check">✓</span>
-                <strong>AI Insights</strong> — rule-based natural-language generation with optional LLM enhancement
+                <strong>Business Insights</strong> — Rule-based natural-language
+                insight generation with optional LLM enhancement.
             </div>
 
         </div>
+
+        <p class="ps-text">
+            The forecasting workflow includes a chronological trailing holdout
+            and a seasonal-naive benchmark. The documented six-month holdout
+            MAPE is 5.14%; this is a single evaluation window, not a guarantee
+            of future forecasting accuracy. Rolling-origin validation and
+            further residual diagnostics remain important next steps.
+        </p>
     </div>
 
 
+    <!-- BUSINESS VALUE -->
     <div class="ps-section">
-        <h4 class="ps-section-title">📊 Business Intelligence</h4>
+        <h4 class="ps-section-title">💼 Business Value &amp; Decision Support</h4>
 
         <ul class="ps-impact-list">
 
             <li>
-                Executive overview of revenue, profit, sales trends, regional performance,
-                and business health.
+                Consolidates sales information into a unified analytical workspace.
             </li>
 
             <li>
-                Sales analytics covering monthly, quarterly, and yearly performance,
-                channel mix, discounts, profitability, and salesperson rankings.
+                Helps executives monitor revenue, profitability and performance trends.
             </li>
 
             <li>
-                Customer analytics including top customers, segmentation, revenue concentration,
-                and Pareto analysis.
+                Enables analysts to investigate customer, product and regional drivers.
             </li>
 
             <li>
-                Product analytics with top/worst performers, ABC classification,
-                category scorecards, and profitability analysis.
+                Supports customer-retention analysis through churn-risk predictions.
             </li>
 
             <li>
-                Regional analysis across country, state, city, and geographic segments.
+                Identifies customer groups for differentiated engagement strategies.
             </li>
 
             <li>
-                Automated executive summaries that convert analytical results into
-                plain-English business insights.
+                Supports demand and sales planning through forecasting workflows.
+            </li>
+
+            <li>
+                Flags unusual transactional patterns for further investigation.
+            </li>
+
+            <li>
+                Identifies potential cross-selling opportunities through recommendations.
+            </li>
+
+            <li>
+                Reduces repetitive manual reporting through downloadable outputs.
             </li>
 
         </ul>
     </div>
 
 
+    <!-- ARCHITECTURE -->
     <div class="ps-section">
-        <h4 class="ps-section-title">🏗️ Architecture</h4>
+        <h4 class="ps-section-title">🏗️ System Architecture</h4>
 
         <div class="ps-architecture">
 
-            <span class="ps-arch-node">Star Schema DB</span>
+            <span class="ps-arch-node">Relational Star Schema</span>
             <span class="ps-arch-arrow">→</span>
 
-            <span class="ps-arch-node">SQLAlchemy</span>
+            <span class="ps-arch-node">Database Manager</span>
             <span class="ps-arch-arrow">→</span>
 
-            <span class="ps-arch-node">Cached Query Layer</span>
+            <span class="ps-arch-node">SQL Query Layer</span>
             <span class="ps-arch-arrow">→</span>
 
             <span class="ps-arch-node">Analytics Engine</span>
             <span class="ps-arch-arrow">→</span>
 
-            <span class="ps-arch-node">ML Models</span>
+            <span class="ps-arch-node">ML Workflows</span>
             <span class="ps-arch-arrow">→</span>
 
-            <span class="ps-arch-node">Streamlit UI</span>
+            <span class="ps-arch-node">Visualization Layer</span>
+            <span class="ps-arch-arrow">→</span>
+
+            <span class="ps-arch-node">Streamlit Application</span>
             <span class="ps-arch-arrow">→</span>
 
             <span class="ps-arch-node">Reports &amp; Insights</span>
 
         </div>
+
+        <p class="ps-text">
+            The codebase separates application pages, database utilities,
+            reusable model classes, chart builders and reporting functions.
+            This provides a foundation for further separation into dedicated
+            data engineering, analytics, model and application-service layers.
+        </p>
     </div>
 
 
+    <!-- ENGINEERING -->
     <div class="ps-section">
-        <h4 class="ps-section-title">🔐 Engineering &amp; Security</h4>
+        <h4 class="ps-section-title">⚙️ Engineering &amp; Reliability</h4>
 
         <div class="ps-features-grid">
 
             <div class="ps-feature">
                 <span class="ps-feature-check">✓</span>
-                Session-based authentication
+                Centralized DatabaseManager
             </div>
 
             <div class="ps-feature">
                 <span class="ps-feature-check">✓</span>
-                Administrator, Analyst &amp; Viewer roles
+                Reusable SQL query and filter utilities
             </div>
 
             <div class="ps-feature">
                 <span class="ps-feature-check">✓</span>
-                Conditional Streamlit navigation
+                Parameterized database filtering
             </div>
 
             <div class="ps-feature">
                 <span class="ps-feature-check">✓</span>
-                Cached database query layer
+                Modular model implementations
             </div>
 
             <div class="ps-feature">
                 <span class="ps-feature-check">✓</span>
-                Centralized logging
+                Reusable Plotly chart components
             </div>
 
             <div class="ps-feature">
                 <span class="ps-feature-check">✓</span>
-                Structured error handling
+                Structured logging and error handling
             </div>
 
             <div class="ps-feature">
                 <span class="ps-feature-check">✓</span>
-                Type hints and modular architecture
+                Caching and reusable utilities
             </div>
 
             <div class="ps-feature">
                 <span class="ps-feature-check">✓</span>
-                Documented security limitations
+                Docker and Docker Compose configuration
+            </div>
+
+            <div class="ps-feature">
+                <span class="ps-feature-check">✓</span>
+                GitHub Actions CI workflow
+            </div>
+
+            <div class="ps-feature">
+                <span class="ps-feature-check">✓</span>
+                Automated test suite and synthetic test fixtures
             </div>
 
         </div>
     </div>
 
 
+    <!-- REPORTING -->
     <div class="ps-section">
-        <h4 class="ps-section-title">📄 Reporting</h4>
+        <h4 class="ps-section-title">📄 Reporting &amp; Exports</h4>
 
         <ul class="ps-impact-list">
 
-            <li>CSV exports for analytical workflows</li>
-            <li>Excel reports generated with OpenPyXL</li>
-            <li>Branded PDF executive summaries</li>
-            <li>Report generation directly from live analytical views</li>
-            <li>Business-ready outputs for offline stakeholder review</li>
+            <li>CSV exports for downstream analytical workflows.</li>
+
+            <li>Excel reporting generated using OpenPyXL.</li>
+
+            <li>Branded PDF executive summaries using FPDF2.</li>
+
+            <li>Reports generated from application analytical views.</li>
+
+            <li>Business-ready outputs for offline stakeholder review.</li>
 
         </ul>
     </div>
 
 
+    <!-- TECH STACK -->
     <div class="ps-section">
-        <h4 class="ps-section-title">🛠️ Tech Stack</h4>
+        <h4 class="ps-section-title">🛠️ Technology Stack</h4>
 
         <div class="ps-tech-pills">
 
             <span class="tech-tag">Python</span>
-            <span class="tech-tag">Pandas</span>
-            <span class="tech-tag">NumPy</span>
             <span class="tech-tag">SQL</span>
             <span class="tech-tag">SQLite</span>
             <span class="tech-tag">SQLAlchemy</span>
+            <span class="tech-tag">Pandas</span>
+            <span class="tech-tag">NumPy</span>
             <span class="tech-tag">Scikit-Learn</span>
             <span class="tech-tag">Streamlit</span>
             <span class="tech-tag">Plotly</span>
             <span class="tech-tag">Altair</span>
+            <span class="tech-tag">Linear Regression</span>
             <span class="tech-tag">K-Means</span>
             <span class="tech-tag">Random Forest</span>
             <span class="tech-tag">Isolation Forest</span>
             <span class="tech-tag">Collaborative Filtering</span>
             <span class="tech-tag">OpenPyXL</span>
             <span class="tech-tag">FPDF2</span>
+            <span class="tech-tag">Docker</span>
+            <span class="tech-tag">GitHub Actions</span>
+            <span class="tech-tag">Pytest</span>
             <span class="tech-tag">Logging</span>
-            <span class="tech-tag">Caching</span>
 
         </div>
     </div>
 
 
+    <!-- DATA TRANSPARENCY -->
     <div class="ps-section">
-        <h4 class="ps-section-title">💼 Business Impact</h4>
+        <h4 class="ps-section-title">🔎 Data &amp; Model Transparency</h4>
 
-        <ul class="ps-impact-list">
+        <p class="ps-text">
+            The application uses a bundled SQLite analytical database. Its
+            provenance, sampling methodology, representativeness and intended
+            business interpretation should be documented before making claims
+            that its results generalize to a real sales organization.
+        </p>
 
-            <li>
-                Provides a single source of truth for enterprise sales analysis.
-            </li>
+        <p class="ps-text">
+            Predictive outputs are analytical decision-support signals, not
+            guaranteed business outcomes. Forecasting requires broader
+            time-series validation; churn requires repeated temporal
+            backtesting; segmentation and recommendations require stability
+            and business-utility evaluation.
+        </p>
 
-            <li>
-                Reduces dependency on fragmented spreadsheets and manually prepared reports.
-            </li>
-
-            <li>
-                Enables executives to monitor business health through consolidated KPIs.
-            </li>
-
-            <li>
-                Helps analysts identify customer, product, regional, and sales-performance patterns.
-            </li>
-
-            <li>
-                Enables proactive customer-risk analysis through churn prediction.
-            </li>
-
-            <li>
-                Supports inventory and sales decisions through product and demand insights.
-            </li>
-
-            <li>
-                Detects unusual transactional behavior through multivariate anomaly detection.
-            </li>
-
-            <li>
-                Converts analytical results into actionable natural-language business insights.
-            </li>
-
-        </ul>
+        <p class="ps-text">
+            The current authentication implementation is a demonstration
+            capability, not production-grade identity and access management.
+            The repository audit also identified a production configuration
+            issue involving the display of demo credentials. This must be
+            corrected and regression-tested before presenting the application
+            as production-secure.
+        </p>
     </div>
 
 
+    <!-- ENGINEERING HIGHLIGHT -->
     <div class="ps-section">
         <h4 class="ps-section-title">🧠 Engineering Highlight</h4>
 
         <p class="ps-text">
-            A key design decision was separating the application into database, analytics, machine
-            learning, visualization, utility, and presentation layers instead of placing business logic
-            directly inside Streamlit pages. The application uses a centralized database manager and
-            reusable query layer so that every page works against the same underlying source of truth.
-            Machine learning components are independently implemented as reusable model classes, making
-            the platform easier to test, extend, and migrate to a larger production architecture.
+            A key architectural decision was to keep database access,
+            analytical queries, machine learning models, visualization,
+            utilities and presentation logic in reusable modules rather
+            than embedding all business logic directly inside Streamlit pages.
         </p>
 
         <p class="ps-text">
-            The project also explicitly documents its production limitations. Demo authentication uses
-            hardcoded credentials and is not presented as production-grade security. A real deployment
-            would require hashed credentials, a proper identity provider, HTTPS, stronger session
-            protection, and database-level access controls.
+            The forecasting workflow uses chronological evaluation rather
+            than a random train-test split. The churn workflow constructs
+            behavioral features before a historical cutoff and defines
+            subsequent customer inactivity as the prediction target.
+            These choices help reduce temporal leakage and make the
+            evaluation methodology more aligned with real business use.
+        </p>
+
+        <p class="ps-text">
+            The next engineering priorities are formal data contracts,
+            data-quality reporting, deeper statistical analysis,
+            repeated temporal model validation, model reproducibility,
+            and stronger production security.
         </p>
     </div>
 
 
+    <!-- PROJECT LINKS -->
     <div class="project-links">
 
         <a href="https://enterprise-sales-intelligence-platform-ycww7ux4gmappy2dnnpuhpf.streamlit.app/"
@@ -3325,10 +3446,12 @@ border: 1px solid rgba(255, 255, 255, 0.1);
                 <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
                 <polyline points="15 3 21 3 21 9"/>
                 <line x1="10" y1="14" x2="21" y2="3"/>
+
             </svg>
 
             Live Dashboard
         </a>
+
 
         <a href="https://github.com/Chalu-2810/Enterprise-Sales-Intelligence-Platform"
            target="_blank"
@@ -3342,189 +3465,783 @@ border: 1px solid rgba(255, 255, 255, 0.1);
                  fill="currentColor">
 
                 <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A13.38 13.38 0 0 0 9 19z"/>
+
             </svg>
 
-            GitHub
+            GitHub Repository
         </a>
 
     </div>
 
 </article>
+<!-- ============ END PROJECT 3 ============ -->
 
 <!-- ============ PROJECT 4: PlacementAI ============ -->
+
+<!-- ============ PROJECT 4: PLACEMENTAI ============ -->
 <article class="project-showcase-card featured scroll-reveal">
+
     <div class="ps-badges">
         <span class="ps-badge ps-badge-featured">⭐ Featured Project</span>
         <span class="ps-badge ps-badge-enterprise">Explainable AI Platform</span>
+        <span class="ps-badge ps-badge-enterprise">Career Intelligence + ML</span>
     </div>
 
     <h3 class="ps-title">PlacementAI</h3>
-    <p class="ps-subtitle">AI Career Readiness &amp; Job Intelligence Platform</p>
-    <p class="ps-pitch">
-        A production-oriented career intelligence platform that goes beyond a simple placement
-        predictor: an explainable ML readiness estimate with per-prediction factor breakdown, a
-        real external job-market intelligence layer, transparent skill-gap prioritization, and a
-        personalized roadmap with persistent progress tracking — built with a from-scratch design
-        system and a 166-test regression suite.
+
+    <p class="ps-subtitle">
+        Intelligent Career Readiness, Resume Analytics &amp; Job Market Intelligence Platform
     </p>
 
+    <p class="ps-pitch">
+        An end-to-end AI-powered career intelligence platform that combines
+        explainable placement-readiness estimation, machine learning model
+        comparison, ATS-style resume analysis, skill-gap prioritization,
+        personalized career roadmaps, and external job-market intelligence.
+        Built with Flask and MySQL, the platform transforms student profiles
+        and career requirements into understandable, actionable insights
+        through a unified web application.
+    </p>
+
+
+    <!-- PROJECT METRICS -->
     <div class="ps-metrics">
-        <div class="ps-metric"><div class="ps-metric-value">20</div><div class="ps-metric-label">Flask Routes</div></div>
-        <div class="ps-metric"><div class="ps-metric-value">166</div><div class="ps-metric-label">Automated Tests</div></div>
-        <div class="ps-metric"><div class="ps-metric-value">5</div><div class="ps-metric-label">ML Models Compared</div></div>
-        <div class="ps-metric"><div class="ps-metric-value">9</div><div class="ps-metric-label">Database Tables</div></div>
-        <div class="ps-metric"><div class="ps-metric-value">12</div><div class="ps-metric-label">Engineered Features</div></div>
+
+        <div class="ps-metric">
+            <div class="ps-metric-value">20</div>
+            <div class="ps-metric-label">Flask Routes</div>
+        </div>
+
+        <div class="ps-metric">
+            <div class="ps-metric-value">166</div>
+            <div class="ps-metric-label">Automated Tests</div>
+        </div>
+
+        <div class="ps-metric">
+            <div class="ps-metric-value">5</div>
+            <div class="ps-metric-label">ML Models Compared</div>
+        </div>
+
+        <div class="ps-metric">
+            <div class="ps-metric-value">9</div>
+            <div class="ps-metric-label">Database Tables</div>
+        </div>
+
+        <div class="ps-metric">
+            <div class="ps-metric-value">12</div>
+            <div class="ps-metric-label">Engineered Features</div>
+        </div>
+
     </div>
 
+
+    <!-- BUSINESS PROBLEM -->
     <div class="ps-section">
         <h4 class="ps-section-title">🎯 Problem Statement</h4>
+
         <p class="ps-text">
-            Most student placement tools either present a black-box "chance of getting a job"
-            percentage with no explanation, or quietly train and evaluate on leaked/synthetic data
-            without disclosing it. Students are left with a number they can't trust and can't act on,
-            and no visibility into which real, current job-market skills would actually move that
-            number.
+            Students often struggle to understand how prepared they are for
+            employment and which skills they should prioritize to become
+            competitive candidates. Traditional placement tools frequently
+            provide generic readiness scores without explaining the factors
+            behind those estimates or connecting them to current job-market
+            requirements.
         </p>
+
         <p class="ps-text">
-            The goal was to build something a recruiter or interviewer could interrogate line by
-            line — where every claim on screen traces to a real calculation, a real external data
-            source, or an explicit, disclosed limitation, never a fabricated metric.
+            At the same time, resume evaluation, skill assessment, job discovery,
+            and career planning are often handled through disconnected tools.
+            This makes it difficult for students to identify specific gaps,
+            compare themselves against role requirements, and follow a
+            structured improvement plan.
+        </p>
+
+        <p class="ps-text">
+            The objective was to create a unified career intelligence system
+            that combines predictive analytics with explainability, resume
+            evaluation, real job-market signals, and personalized career
+            development guidance.
         </p>
     </div>
 
+
+    <!-- SOLUTION -->
     <div class="ps-section">
-        <h4 class="ps-section-title">💡 Solution</h4>
+        <h4 class="ps-section-title">💡 Solution &amp; Approach</h4>
+
         <p class="ps-text">
-            The ML core compares five model families (Logistic Regression, Decision Tree, Random
-            Forest, Gradient Boosting, SVM) via stratified 5-fold cross-validation, selecting by
-            balanced accuracy + ROC-AUC rather than raw accuracy so the imbalanced class split can't
-            game the result. A full leakage audit quantified exactly how much of the training
-            label is recoverable from a linear formula of its own inputs (92.33%) — disclosed
-            directly in the UI, not buried in a report nobody reads.
+            Designed and developed a Flask-based career intelligence
+            application backed by a MySQL relational database. The platform
+            integrates machine learning, document processing, skill matching,
+            job-market data retrieval, and personalized progress tracking.
         </p>
+
         <p class="ps-text">
-            Every readiness estimate ships with an exact explainability breakdown: for the selected
-            Logistic Regression model, each feature's contribution is
-            <code>coefficient × scaled_value</code> — not an approximation, not SHAP — verified in
-            tests to reproduce scikit-learn's own <code>decision_function()</code> output to
-            floating-point precision.
+            The predictive component compares five classification algorithms
+            using stratified cross-validation and evaluates models using
+            balanced accuracy and ROC-AUC. Rather than presenting a readiness
+            estimate as an unexplained percentage, the application provides
+            a feature-level contribution breakdown for individual predictions.
         </p>
+
         <p class="ps-text">
-            Beyond prediction, a Job Market Intelligence layer pulls real postings from the RemoteOK
-            API on a scheduled offline refresh (never live, per-request), builds a Skill Gap Engine
-            ranking missing skills by <code>Gap × Importance</code> against real per-role demand
-            data, and powers an interactive "Am I Qualified?" matcher and a ranked Job Role
-            Recommendation Engine — all reusing one transparent keyword-matching function rather
-            than four separate implementations.
+            The career intelligence layer extends beyond prediction:
+            uploaded PDF resumes are analyzed, skills are matched against
+            role requirements, missing competencies are prioritized, and
+            personalized learning roadmaps help users track their progress.
+        </p>
+
+        <p class="ps-text">
+            External job postings are retrieved through the RemoteOK API
+            using a scheduled snapshot-refresh architecture. This connects
+            career recommendations to collected job-market information
+            without relying on fabricated demand statistics.
         </p>
     </div>
 
+
+    <!-- KEY FEATURES -->
     <div class="ps-section">
-        <h4 class="ps-section-title">✅ Key Features</h4>
+        <h4 class="ps-section-title">🚀 Key Platform Capabilities</h4>
+
         <div class="ps-features-grid">
-            <div class="ps-feature"><span class="ps-feature-check">✓</span>Explainable placement readiness estimate (exact coefficient decomposition)</div>
-            <div class="ps-feature"><span class="ps-feature-check">✓</span>5-model comparison, selected by cross-validated balanced accuracy + ROC-AUC</div>
-            <div class="ps-feature"><span class="ps-feature-check">✓</span>Disclosed synthetic dataset + quantified target-leakage audit</div>
-            <div class="ps-feature"><span class="ps-feature-check">✓</span>Real ATS resume scoring (5 weighted categories)</div>
-            <div class="ps-feature"><span class="ps-feature-check">✓</span>Live job-market data via RemoteOK, snapshot-cached architecture</div>
-            <div class="ps-feature"><span class="ps-feature-check">✓</span>Skill Gap Engine — Gap × Importance prioritization</div>
-            <div class="ps-feature"><span class="ps-feature-check">✓</span>Interactive "Am I Qualified?" role-vs-skills matcher</div>
-            <div class="ps-feature"><span class="ps-feature-check">✓</span>Job Role Recommendation Engine (ranked, real match %)</div>
-            <div class="ps-feature"><span class="ps-feature-check">✓</span>Personalized 30/60/90 roadmap with persistent completion tracking</div>
-            <div class="ps-feature"><span class="ps-feature-check">✓</span>Admin analytics: 6 charts, summary stats, student table</div>
-            <div class="ps-feature"><span class="ps-feature-check">✓</span>CSRF protection, rate limiting, timing-safe authentication</div>
-            <div class="ps-feature"><span class="ps-feature-check">✓</span>166-test automated regression suite</div>
+
+            <div class="ps-feature">
+                <span class="ps-feature-check">✓</span>
+                Explainable placement-readiness estimation
+            </div>
+
+            <div class="ps-feature">
+                <span class="ps-feature-check">✓</span>
+                Comparison of five machine learning algorithms
+            </div>
+
+            <div class="ps-feature">
+                <span class="ps-feature-check">✓</span>
+                Cross-validated model selection
+            </div>
+
+            <div class="ps-feature">
+                <span class="ps-feature-check">✓</span>
+                Feature-level prediction explanations
+            </div>
+
+            <div class="ps-feature">
+                <span class="ps-feature-check">✓</span>
+                PDF resume parsing and ATS-style scoring
+            </div>
+
+            <div class="ps-feature">
+                <span class="ps-feature-check">✓</span>
+                Five-category weighted resume evaluation
+            </div>
+
+            <div class="ps-feature">
+                <span class="ps-feature-check">✓</span>
+                Automated skill extraction and matching
+            </div>
+
+            <div class="ps-feature">
+                <span class="ps-feature-check">✓</span>
+                Skill-gap analysis and prioritization
+            </div>
+
+            <div class="ps-feature">
+                <span class="ps-feature-check">✓</span>
+                Interactive role qualification assessment
+            </div>
+
+            <div class="ps-feature">
+                <span class="ps-feature-check">✓</span>
+                Ranked job-role recommendations
+            </div>
+
+            <div class="ps-feature">
+                <span class="ps-feature-check">✓</span>
+                External job-market intelligence via RemoteOK
+            </div>
+
+            <div class="ps-feature">
+                <span class="ps-feature-check">✓</span>
+                Personalized 30/60/90-day career roadmap
+            </div>
+
+            <div class="ps-feature">
+                <span class="ps-feature-check">✓</span>
+                Persistent roadmap progress tracking
+            </div>
+
+            <div class="ps-feature">
+                <span class="ps-feature-check">✓</span>
+                Administrative usage and performance analytics
+            </div>
+
+            <div class="ps-feature">
+                <span class="ps-feature-check">✓</span>
+                Secure application workflows and validation
+            </div>
+
         </div>
     </div>
 
+
+    <!-- DATA SCIENCE PIPELINE -->
     <div class="ps-section">
-        <h4 class="ps-section-title">🔬 ML Pipeline</h4>
+        <h4 class="ps-section-title">🔬 Data Science &amp; ML Pipeline</h4>
+
         <div class="ps-pipeline">
-            <span class="ps-pipeline-step"><span class="ps-pipeline-num">1</span>Feature Engineering</span>
-            <span class="ps-pipeline-step"><span class="ps-pipeline-num">2</span>Stratified Train/Test Split</span>
-            <span class="ps-pipeline-step"><span class="ps-pipeline-num">3</span>5-Fold Cross-Validation</span>
-            <span class="ps-pipeline-step"><span class="ps-pipeline-num">4</span>Model Comparison</span>
-            <span class="ps-pipeline-step"><span class="ps-pipeline-num">5</span>Selection (Balanced Acc. + ROC-AUC)</span>
-            <span class="ps-pipeline-step"><span class="ps-pipeline-num">6</span>Held-Out Evaluation</span>
-            <span class="ps-pipeline-step"><span class="ps-pipeline-num">7</span>Per-Prediction Explainability</span>
+
+            <span class="ps-pipeline-step">
+                <span class="ps-pipeline-num">1</span>
+                Student Data
+            </span>
+
+            <span class="ps-pipeline-step">
+                <span class="ps-pipeline-num">2</span>
+                Data Preparation
+            </span>
+
+            <span class="ps-pipeline-step">
+                <span class="ps-pipeline-num">3</span>
+                Feature Engineering
+            </span>
+
+            <span class="ps-pipeline-step">
+                <span class="ps-pipeline-num">4</span>
+                Stratified Split
+            </span>
+
+            <span class="ps-pipeline-step">
+                <span class="ps-pipeline-num">5</span>
+                Cross-Validation
+            </span>
+
+            <span class="ps-pipeline-step">
+                <span class="ps-pipeline-num">6</span>
+                Model Comparison
+            </span>
+
+            <span class="ps-pipeline-step">
+                <span class="ps-pipeline-num">7</span>
+                Model Selection
+            </span>
+
+            <span class="ps-pipeline-step">
+                <span class="ps-pipeline-num">8</span>
+                Held-Out Evaluation
+            </span>
+
+            <span class="ps-pipeline-step">
+                <span class="ps-pipeline-num">9</span>
+                Prediction Explainability
+            </span>
+
+            <span class="ps-pipeline-step">
+                <span class="ps-pipeline-num">10</span>
+                Career Decision Support
+            </span>
+
         </div>
     </div>
 
+
+    <!-- MACHINE LEARNING -->
     <div class="ps-section">
-        <h4 class="ps-section-title">📊 Engineering &amp; Product Impact</h4>
+        <h4 class="ps-section-title">🤖 Machine Learning Models</h4>
+
+        <div class="ps-features-grid">
+
+            <div class="ps-feature">
+                <span class="ps-feature-check">✓</span>
+                <strong>Logistic Regression</strong> — interpretable
+                classification and feature contribution analysis.
+            </div>
+
+            <div class="ps-feature">
+                <span class="ps-feature-check">✓</span>
+                <strong>Decision Tree</strong> — rule-based classification
+                and interpretable decision boundaries.
+            </div>
+
+            <div class="ps-feature">
+                <span class="ps-feature-check">✓</span>
+                <strong>Random Forest</strong> — ensemble-based
+                classification.
+            </div>
+
+            <div class="ps-feature">
+                <span class="ps-feature-check">✓</span>
+                <strong>Gradient Boosting</strong> — sequential
+                ensemble learning.
+            </div>
+
+            <div class="ps-feature">
+                <span class="ps-feature-check">✓</span>
+                <strong>Support Vector Machine</strong> — margin-based
+                classification.
+            </div>
+
+        </div>
+
+        <p class="ps-text">
+            Model selection uses stratified five-fold cross-validation,
+            with balanced accuracy and ROC-AUC as selection criteria.
+            The system also includes held-out evaluation and an explicit
+            investigation of target leakage.
+        </p>
+
+        <p class="ps-text">
+            For the selected Logistic Regression model, individual feature
+            contributions are calculated using the coefficient multiplied
+            by the scaled feature value. The decomposition is verified
+            against scikit-learn's decision function, providing a
+            traceable explanation of the model's decision score.
+        </p>
+    </div>
+
+
+    <!-- RESUME ANALYTICS -->
+    <div class="ps-section">
+        <h4 class="ps-section-title">📄 Resume Intelligence &amp; ATS Analytics</h4>
+
+        <p class="ps-text">
+            The resume intelligence module processes uploaded PDF resumes
+            and evaluates candidate profiles against structured skill
+            requirements. It converts resume content into useful
+            career-readiness information rather than relying only on
+            a generic resume score.
+        </p>
+
         <ul class="ps-impact-list">
-            <li>Zero-drift feature engineering — one canonical implementation shared by training and inference</li>
-            <li>Explainability verified against scikit-learn's own decision function, not approximated</li>
-            <li>Real external job-market data, never fabricated stats or fake demand percentages</li>
-            <li>Every "why" behind a score is traceable — no black-box claims anywhere in the UI</li>
-            <li>Security-hardened: CSRF, rate limiting, upload validation, sanitized error handling</li>
-            <li>166 automated tests covering ML consistency, security, and every major user workflow</li>
+
+            <li>PDF resume text extraction using PyMuPDF.</li>
+
+            <li>ATS-style evaluation across five weighted categories.</li>
+
+            <li>Skill identification and comparison against role requirements.</li>
+
+            <li>Resume-to-role matching and qualification assessment.</li>
+
+            <li>Identification of missing skills and improvement areas.</li>
+
+            <li>Actionable feedback to support resume improvement.</li>
+
         </ul>
     </div>
 
+
+    <!-- JOB MARKET INTELLIGENCE -->
     <div class="ps-section">
-        <h4 class="ps-section-title">🏗️ Architecture</h4>
-        <div class="ps-architecture">
-            <span class="ps-arch-node">Student</span>
-            <span class="ps-arch-arrow">→</span>
-            <span class="ps-arch-node">Flask</span>
-            <span class="ps-arch-arrow">→</span>
-            <span class="ps-arch-node">ML Prediction + Explainability</span>
-            <span class="ps-arch-arrow">→</span>
-            <span class="ps-arch-node">Career Intelligence</span>
+        <h4 class="ps-section-title">🌐 Job Market Intelligence</h4>
+
+        <p class="ps-text">
+            The platform incorporates external job-market information
+            through the RemoteOK API. Job postings are collected and
+            refreshed through an offline snapshot process, with the
+            resulting data stored for application use.
+        </p>
+
+        <ul class="ps-impact-list">
+
+            <li>External job-posting retrieval through RemoteOK.</li>
+
+            <li>Scheduled data refresh instead of per-request live retrieval.</li>
+
+            <li>Role-specific skill demand information from collected postings.</li>
+
+            <li>Skill-gap ranking using Gap × Importance prioritization.</li>
+
+            <li>Interactive qualification matching against job-role requirements.</li>
+
+            <li>Ranked job-role recommendations using transparent skill matching.</li>
+
+        </ul>
+
+        <p class="ps-text">
+            Job-market insights reflect the collected external posting
+            snapshots and their coverage. They should not be interpreted
+            as a complete representation of the entire employment market.
+        </p>
+    </div>
+
+
+    <!-- PERSONALIZED ROADMAP -->
+    <div class="ps-section">
+        <h4 class="ps-section-title">🗺️ Personalized Career Roadmap</h4>
+
+        <p class="ps-text">
+            PlacementAI translates identified skill gaps into a structured
+            development plan. Its 30/60/90-day roadmap helps students
+            organize their learning priorities and track progress over time.
+        </p>
+
+        <div class="ps-features-grid">
+
+            <div class="ps-feature">
+                <span class="ps-feature-check">✓</span>
+                <strong>30 Days</strong> — foundational skill development
+                and immediate improvement priorities.
+            </div>
+
+            <div class="ps-feature">
+                <span class="ps-feature-check">✓</span>
+                <strong>60 Days</strong> — deeper competency development
+                and practical skill building.
+            </div>
+
+            <div class="ps-feature">
+                <span class="ps-feature-check">✓</span>
+                <strong>90 Days</strong> — career preparation and
+                progress consolidation.
+            </div>
+
         </div>
+
+        <p class="ps-text">
+            Roadmap completion is persistently tracked so users can
+            monitor their development rather than repeatedly receiving
+            disconnected recommendations.
+        </p>
+    </div>
+
+
+    <!-- ADMIN ANALYTICS -->
+    <div class="ps-section">
+        <h4 class="ps-section-title">📊 Administrative Analytics</h4>
+
+        <p class="ps-text">
+            The administrative workspace provides operational visibility
+            into application usage and system behavior.
+        </p>
+
+        <ul class="ps-impact-list">
+
+            <li>Six administrative analytics charts.</li>
+
+            <li>Usage summaries and key application statistics.</li>
+
+            <li>Student-level administrative data views.</li>
+
+            <li>Application performance and latency analytics.</li>
+
+            <li>Quality and operational monitoring indicators.</li>
+
+            <li>Cost-related analytics where applicable.</li>
+
+        </ul>
+    </div>
+
+
+    <!-- BUSINESS AND PRODUCT IMPACT -->
+    <div class="ps-section">
+        <h4 class="ps-section-title">💼 Business &amp; Product Impact</h4>
+
+        <ul class="ps-impact-list">
+
+            <li>
+                Converts student profile information into structured
+                career-readiness insights.
+            </li>
+
+            <li>
+                Makes model predictions easier to interpret through
+                feature-level explanations.
+            </li>
+
+            <li>
+                Helps candidates identify skill gaps relative to
+                selected job roles.
+            </li>
+
+            <li>
+                Connects career preparation with external job-posting
+                information.
+            </li>
+
+            <li>
+                Supports structured learning through personalized
+                development roadmaps.
+            </li>
+
+            <li>
+                Consolidates resume evaluation, role matching and
+                career planning in one application.
+            </li>
+
+            <li>
+                Provides administrators with application usage and
+                operational analytics.
+            </li>
+
+        </ul>
+    </div>
+
+
+    <!-- ARCHITECTURE -->
+    <div class="ps-section">
+        <h4 class="ps-section-title">🏗️ System Architecture</h4>
+
+        <div class="ps-architecture">
+
+            <span class="ps-arch-node">Student Profile</span>
+            <span class="ps-arch-arrow">→</span>
+
+            <span class="ps-arch-node">Flask Application</span>
+            <span class="ps-arch-arrow">→</span>
+
+            <span class="ps-arch-node">Feature Engineering</span>
+            <span class="ps-arch-arrow">→</span>
+
+            <span class="ps-arch-node">ML Prediction</span>
+            <span class="ps-arch-arrow">→</span>
+
+            <span class="ps-arch-node">Explainability</span>
+
+        </div>
+
         <div class="ps-architecture" style="margin-top:0.75rem">
+
+            <span class="ps-arch-node">PDF Resume</span>
+            <span class="ps-arch-arrow">→</span>
+
+            <span class="ps-arch-node">Text Extraction</span>
+            <span class="ps-arch-arrow">→</span>
+
+            <span class="ps-arch-node">Skill Matching</span>
+            <span class="ps-arch-arrow">→</span>
+
+            <span class="ps-arch-node">Career Roadmap</span>
+
+        </div>
+
+        <div class="ps-architecture" style="margin-top:0.75rem">
+
             <span class="ps-arch-node">RemoteOK API</span>
             <span class="ps-arch-arrow">→</span>
-            <span class="ps-arch-node">Offline Refresh Script</span>
+
+            <span class="ps-arch-node">Offline Refresh</span>
             <span class="ps-arch-arrow">→</span>
+
             <span class="ps-arch-node">MySQL Snapshot</span>
             <span class="ps-arch-arrow">→</span>
-            <span class="ps-arch-node">Job Market UI</span>
+
+            <span class="ps-arch-node">Job Intelligence</span>
+
+        </div>
+
+        <p class="ps-text">
+            The application uses Flask routes and server-rendered
+            Jinja templates, with MySQL as its relational storage layer.
+            Machine learning, document processing, career intelligence
+            and application workflows are integrated into the web
+            application.
+        </p>
+    </div>
+
+
+    <!-- SECURITY AND TESTING -->
+    <div class="ps-section">
+        <h4 class="ps-section-title">🔐 Security, Testing &amp; Reliability</h4>
+
+        <div class="ps-features-grid">
+
+            <div class="ps-feature">
+                <span class="ps-feature-check">✓</span>
+                CSRF protection with Flask-WTF
+            </div>
+
+            <div class="ps-feature">
+                <span class="ps-feature-check">✓</span>
+                Rate limiting with Flask-Limiter
+            </div>
+
+            <div class="ps-feature">
+                <span class="ps-feature-check">✓</span>
+                Timing-safe authentication checks
+            </div>
+
+            <div class="ps-feature">
+                <span class="ps-feature-check">✓</span>
+                Resume upload validation
+            </div>
+
+            <div class="ps-feature">
+                <span class="ps-feature-check">✓</span>
+                Sanitized application error handling
+            </div>
+
+            <div class="ps-feature">
+                <span class="ps-feature-check">✓</span>
+                Regression tests for ML consistency
+            </div>
+
+            <div class="ps-feature">
+                <span class="ps-feature-check">✓</span>
+                Automated security and workflow tests
+            </div>
+
+            <div class="ps-feature">
+                <span class="ps-feature-check">✓</span>
+                166 documented automated tests
+            </div>
+
         </div>
     </div>
 
+
+    <!-- DESIGN SYSTEM -->
     <div class="ps-section">
-        <h4 class="ps-section-title">🛠️ Tech Stack</h4>
+        <h4 class="ps-section-title">🎨 Product Design &amp; User Experience</h4>
+
+        <p class="ps-text">
+            The application includes a custom visual design system
+            developed around the documented Waypoint interface concept.
+            The interface uses a career-readiness gauge, instrument-style
+            metrics, structured navigation and responsive layouts to
+            make analytical outputs understandable to students and
+            administrators.
+        </p>
+
+        <ul class="ps-impact-list">
+
+            <li>Custom application design system and visual components.</li>
+
+            <li>Semicircular career-readiness gauge.</li>
+
+            <li>Instrument-style analytical metric presentation.</li>
+
+            <li>Responsive navigation and layout.</li>
+
+            <li>Accessibility-conscious interface patterns.</li>
+
+        </ul>
+    </div>
+
+
+    <!-- TECH STACK -->
+    <div class="ps-section">
+        <h4 class="ps-section-title">🛠️ Technology Stack</h4>
+
         <div class="ps-tech-pills">
+
             <span class="tech-tag">Python</span>
             <span class="tech-tag">Flask</span>
             <span class="tech-tag">MySQL</span>
             <span class="tech-tag">Scikit-Learn</span>
             <span class="tech-tag">Pandas</span>
             <span class="tech-tag">NumPy</span>
+            <span class="tech-tag">Logistic Regression</span>
+            <span class="tech-tag">Random Forest</span>
+            <span class="tech-tag">Gradient Boosting</span>
+            <span class="tech-tag">Decision Tree</span>
+            <span class="tech-tag">SVM</span>
+            <span class="tech-tag">PyMuPDF</span>
             <span class="tech-tag">Flask-WTF</span>
             <span class="tech-tag">Flask-Limiter</span>
-            <span class="tech-tag">PyMuPDF</span>
+            <span class="tech-tag">Jinja2</span>
+            <span class="tech-tag">HTML</span>
+            <span class="tech-tag">CSS</span>
+            <span class="tech-tag">JavaScript</span>
+            <span class="tech-tag">Chart.js</span>
             <span class="tech-tag">pytest</span>
             <span class="tech-tag">Gunicorn</span>
-            <span class="tech-tag">Chart.js</span>
+            <span class="tech-tag">RemoteOK API</span>
+
         </div>
     </div>
 
+
+    <!-- DATA AND MODEL TRANSPARENCY -->
     <div class="ps-section">
-        <h4 class="ps-section-title">🧠 Engineering Highlight</h4>
+        <h4 class="ps-section-title">🔎 Dataset &amp; Model Transparency</h4>
+
         <p class="ps-text">
-            The most interesting bug wasn't in the model — it was between it and the app. An audit
-            found the training pipeline and the live inference code were silently computing one of
-            the model's own input features with two different formulas, meaning every live prediction
-            was scored on slightly wrong data. Fixed by consolidating both paths into a single
-            canonical feature-engineering module, with a regression test that would catch the two
-            paths ever diverging again.
+            The placement-readiness model was developed using a synthetic
+            dataset of approximately 1,200 student records. Its target
+            labels are formula-generated rather than independently
+            observed real-world placement outcomes.
+        </p>
+
+        <p class="ps-text">
+            The leakage audit identified approximately 92.33% agreement
+            between the target and a formula recoverable from the model
+            inputs. This is an important limitation: high predictive
+            performance on this dataset does not establish that the model
+            can accurately predict actual student employment outcomes.
+        </p>
+
+        <p class="ps-text">
+            The model is therefore presented as an explainable analytical
+            demonstration, not a validated employment prediction system.
+            Real-world validation would require representative student
+            data, independently observed placement outcomes, appropriate
+            consent and privacy safeguards, and evaluation across
+            different institutions and student populations.
+        </p>
+
+        <p class="ps-text">
+            External job-market information is sourced separately through
+            RemoteOK snapshots. Its coverage and collection date should
+            be considered when interpreting role and skill-demand results.
         </p>
     </div>
 
-    <div class="project-links">
-        <a href="https://placement-ai-9cvb.onrender.com/login" target="_blank" rel="noopener noreferrer" class="project-link primary">
-             Live Demo
-        </a>
-        <a href="https://github.com/Chalu-2810/Placement-AI-AI-Career-Readiness-Job-Intelligence-Platform" target="_blank" rel="noopener noreferrer" class="project-link secondary">
-             GitHub
-        </a>
-    </div>
-</article>
 
-        <!-- ============ PROJECT 5: Job Market Intelligence Dashboard ============ -->
+    <!-- ENGINEERING HIGHLIGHT -->
+    <div class="ps-section">
+        <h4 class="ps-section-title">🧠 Engineering Highlight</h4>
+
+        <p class="ps-text">
+            One of the most important engineering findings came from
+            auditing the model training and live inference workflows.
+            They were calculating one engineered input feature using
+            different formulas. This meant that the live application
+            could score a student using data that did not match the
+            model's training feature definition.
+        </p>
+
+        <p class="ps-text">
+            The issue was resolved by consolidating feature engineering
+            into one canonical implementation shared by training and
+            inference. Regression tests were added to detect future
+            inconsistencies.
+        </p>
+
+        <p class="ps-text">
+            This project demonstrates that building a reliable ML
+            application requires more than selecting an algorithm:
+            feature consistency, leakage investigation, evaluation
+            methodology, explainability, security and software testing
+            are equally important.
+        </p>
+    </div>
+
+
+    <!-- PROJECT LINKS -->
+    <div class="project-links">
+
+        <a href="https://placement-ai-9cvb.onrender.com/login"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="project-link primary">
+
+            Live Demo
+        </a>
+
+        <a href="https://github.com/Chalu-2810/Placement-AI-AI-Career-Readiness-Job-Intelligence-Platform"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="project-link secondary">
+
+            GitHub Repository
+        </a>
+
+    </div>
+
+</article>
+<!-- ============ END PROJECT 4: PLACEMENTAI ============ -->
+
+        <!-- ============ PROJECT 5: AI CAREER COPILOT ============ -->
         <article class="project-showcase-card scroll-reveal">
             <div class="ps-badges">
                 <span class="ps-badge ps-badge-featured">⭐ Featured Project</span>
@@ -3685,7 +4402,1488 @@ border: 1px solid rgba(255, 255, 255, 0.1);
 
     </div>
 </section>
+    
+<!-- ============ PROJECT: SEA LEVEL INSIGHTS ============ -->
+<article class="project-showcase-card featured scroll-reveal">
 
+    <div class="ps-badges">
+        <span class="ps-badge ps-badge-featured">⭐ Featured Project</span>
+        <span class="ps-badge ps-badge-enterprise">Predictive Analytics System</span>
+        <span class="ps-badge">Scientific Data Analytics</span>
+    </div>
+
+    <h3 class="ps-title">
+        SeaLevel Insights
+    </h3>
+
+    <p class="ps-subtitle">
+        Global Sea-Level Trend Analytics & Forecasting Platform
+    </p>
+
+    <p class="ps-pitch">
+        An interactive scientific data intelligence platform that
+        combines historical climate datasets, advanced data preprocessing,
+        statistical regression modeling, predictive forecasting, and
+        analytical visualization to investigate global sea-level changes
+        from 1880 to 2023.
+
+        Designed to transform historical ocean-level observations into
+        meaningful analytical insights through calibrated data integration,
+        model comparison, uncertainty estimation, and interactive
+        forecasting dashboards.
+    </p>
+
+    <!-- PROJECT METRICS -->
+    <div class="ps-metrics">
+        <div class="ps-metric">
+            <strong>144</strong>
+            <span>Yearly Observations</span>
+        </div>
+        <div class="ps-metric">
+            <strong>2</strong>
+            <span>Regression Models</span>
+        </div>
+        <div class="ps-metric">
+            <strong>1880–2023</strong>
+            <span>Historical Coverage</span>
+        </div>
+        <div class="ps-metric">
+            <strong>95%</strong>
+            <span>Prediction Intervals</span>
+        </div>
+        <div class="ps-metric">
+            <strong>35</strong>
+            <span>Reported Tests</span>
+        </div>
+    </div>
+
+    <!-- OVERVIEW -->
+    <div class="ps-section">
+        <h4>🎯 Project Overview</h4>
+
+        <p>
+            SeaLevel Insights is an end-to-end data analytics and
+            statistical forecasting application developed to investigate
+            long-term global average sea-level trends using historical
+            EPA/CSIRO and NOAA observations.
+
+            The platform integrates historical tide-gauge reconstructions
+            and satellite altimetry measurements into a continuous,
+            calibrated time series covering 1880–2023.
+        </p>
+
+        <p>
+            Beyond historical trend visualization, the system implements
+            statistical regression models, model-performance comparison,
+            analytical prediction intervals, automated insight generation,
+            and interactive forecasting capabilities.
+        </p>
+
+        <p>
+            The application also incorporates data-quality diagnostics
+            and a dedicated methodology section to communicate
+            preprocessing decisions, modeling assumptions, limitations,
+            and statistical findings transparently.
+        </p>
+    </div>
+
+    <!-- CORE FEATURES -->
+    <div class="ps-section">
+        <h4>🚀 Core Features & Capabilities</h4>
+
+        <div class="ps-features-grid">
+
+            <div class="ps-feature">
+                <h5>🌊 Historical Sea-Level Analytics</h5>
+                <p>
+                    Analysis of global average sea-level observations
+                    spanning 1880–2023, combining historical CSIRO
+                    tide-gauge reconstructions and NOAA satellite
+                    altimetry measurements.
+                </p>
+            </div>
+
+            <div class="ps-feature">
+                <h5>🔄 Multi-Source Data Integration</h5>
+                <p>
+                    Integration of CSIRO and NOAA datasets using
+                    overlap-based baseline calibration to eliminate
+                    artificial discontinuities and construct a
+                    continuous historical time series.
+                </p>
+            </div>
+
+            <div class="ps-feature">
+                <h5>🧹 Data Engineering & Quality Validation</h5>
+                <p>
+                    Automated schema validation, missing-value detection,
+                    duplicate-year checks, chronological continuity
+                    verification, source-level observation tracking,
+                    and modeling-readiness assessment.
+                </p>
+            </div>
+
+            <div class="ps-feature">
+                <h5>📈 Statistical Trend Analysis</h5>
+                <p>
+                    Long-term sea-level trend estimation, recent-period
+                    trend analysis, rolling averages, and nonlinear
+                    trend exploration using statistical regression.
+                </p>
+            </div>
+
+            <div class="ps-feature">
+                <h5>🤖 Predictive Regression Modeling</h5>
+                <p>
+                    Implementation of Linear Regression and
+                    Degree-2 Polynomial Regression to analyze
+                    historical sea-level patterns and estimate
+                    future trends.
+                </p>
+            </div>
+
+            <div class="ps-feature">
+                <h5>📊 Model Evaluation & Comparison</h5>
+                <p>
+                    Automated comparison of candidate regression
+                    models using R², Mean Absolute Error (MAE),
+                    and Root Mean Squared Error (RMSE).
+                </p>
+            </div>
+
+            <div class="ps-feature">
+                <h5>📉 Forecast Uncertainty Analysis</h5>
+                <p>
+                    Analytical 95% prediction intervals using
+                    Ordinary Least Squares theory for linear
+                    regression and coefficient covariance
+                    calculations for polynomial regression.
+                </p>
+            </div>
+
+            <div class="ps-feature">
+                <h5>💡 Automated Analytical Insights</h5>
+                <p>
+                    Dynamic generation of plain-language findings
+                    covering total historical rise, long-term
+                    rate of change, and recent acceleration
+                    based on fitted statistical models.
+                </p>
+            </div>
+
+            <div class="ps-feature">
+                <h5>📊 Interactive Visualization Dashboard</h5>
+                <p>
+                    Interactive Plotly charts featuring observed
+                    measurements, regression curves, confidence
+                    bands, forecast regions, rolling averages,
+                    hover interactions, and downloadable charts.
+                </p>
+            </div>
+
+            <div class="ps-feature">
+                <h5>🔮 Dynamic Forecasting Interface</h5>
+                <p>
+                    Adjustable prediction-year selection,
+                    side-by-side model forecasts, prediction
+                    intervals, data coverage information,
+                    and transparent assumptions and limitations.
+                </p>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- DATA ENGINEERING PIPELINE -->
+    <div class="ps-section">
+        <h4>🏗️ Data Engineering & Integration Pipeline</h4>
+
+        <div class="ps-pipeline">
+            <span>CSIRO Historical Data</span>
+            <span class="pipeline-arrow">+</span>
+            <span>NOAA Satellite Data</span>
+            <span class="pipeline-arrow">→</span>
+            <span>Data Validation</span>
+            <span class="pipeline-arrow">→</span>
+            <span>Overlap Calibration</span>
+            <span class="pipeline-arrow">→</span>
+            <span>Continuous Time Series</span>
+            <span class="pipeline-arrow">→</span>
+            <span>Statistical Analysis</span>
+        </div>
+
+        <p>
+            <strong>Data sources:</strong>
+            Historical CSIRO tide-gauge reconstructions and NOAA
+            satellite altimetry observations, distributed through
+            the included EPA sea-level dataset.
+        </p>
+
+        <p>
+            <strong>Calibration methodology:</strong>
+            The overlapping 1993–2013 observations are used to
+            calculate the mean difference between the two data
+            sources. The resulting calibration offset is applied
+            to NOAA measurements before merging the datasets.
+        </p>
+
+        <p>
+            <strong>Verified calibration offset:</strong>
+            Approximately +0.169 inches (mean CSIRO minus NOAA).
+        </p>
+
+        <p>
+            <strong>Final analytical dataset:</strong>
+            144 continuous yearly observations covering 1880–2023,
+            with 134 CSIRO observations and 31 NOAA observations
+            contributing to the integrated dataset.
+        </p>
+    </div>
+
+    <!-- STATISTICAL MODELING -->
+    <div class="ps-section">
+        <h4>🧠 Statistical Modeling & Forecasting Pipeline</h4>
+
+        <div class="ps-pipeline">
+            <span>Historical Observations</span>
+            <span class="pipeline-arrow">→</span>
+            <span>Feature Preparation</span>
+            <span class="pipeline-arrow">→</span>
+            <span>Regression Modeling</span>
+            <span class="pipeline-arrow">→</span>
+            <span>Model Evaluation</span>
+            <span class="pipeline-arrow">→</span>
+            <span>Future Estimation</span>
+            <span class="pipeline-arrow">→</span>
+            <span>Uncertainty Analysis</span>
+        </div>
+
+        <p>
+            <strong>Models implemented:</strong>
+            All-Time Linear Regression, Post-2000 Linear Regression,
+            and Degree-2 Polynomial Regression.
+        </p>
+
+        <p>
+            <strong>Modeling approach:</strong>
+            Linear regression captures the overall historical trend,
+            recent-period regression investigates changes in the
+            more recent record, and polynomial regression captures
+            nonlinear curvature in the historical observations.
+        </p>
+
+        <p>
+            <strong>Evaluation metrics:</strong>
+            R², Mean Absolute Error (MAE), and Root Mean Squared
+            Error (RMSE).
+        </p>
+
+        <p>
+            <strong>Uncertainty estimation:</strong>
+            Analytical 95% prediction intervals using regression
+            uncertainty calculations rather than simulated
+            or bootstrapped intervals.
+        </p>
+    </div>
+
+    <!-- ANALYTICAL RESULTS -->
+    <div class="ps-section">
+        <h4>📊 Historical Analysis & Key Findings</h4>
+
+        <p>
+            Analysis of the integrated historical dataset produced
+            the following findings:
+        </p>
+
+        <div class="ps-features-grid">
+
+            <div class="ps-feature">
+                <h5>10.37 Inches</h5>
+                <p>
+                    Observed total sea-level rise across
+                    the 1880–2023 historical record.
+                </p>
+            </div>
+
+            <div class="ps-feature">
+                <h5>0.80 in/decade</h5>
+                <p>
+                    Estimated long-term linear rate of
+                    sea-level rise.
+                </p>
+            </div>
+
+            <div class="ps-feature">
+                <h5>1.65 in/decade</h5>
+                <p>
+                    Estimated linear rate during the
+                    post-2000 period.
+                </p>
+            </div>
+
+            <div class="ps-feature">
+                <h5>R² ≈ 0.990</h5>
+                <p>
+                    In-sample fit of the Degree-2
+                    Polynomial Regression model.
+                </p>
+            </div>
+
+        </div>
+
+        <p>
+            <strong>Historical trend interpretation:</strong>
+            The estimated post-2000 linear rate is approximately
+            twice the full-history linear rate. The polynomial
+            model captures the curvature observed in the
+            historical dataset.
+        </p>
+
+        <p>
+            <strong>Illustrative forecasting result:</strong>
+            The all-time linear model estimates approximately
+            10.65 inches by 2050, with a 95% prediction interval
+            of approximately 9.57–11.74 inches, relative to
+            the project's 1880 reference level.
+        </p>
+
+        <p>
+            <strong>Evaluation transparency:</strong>
+            Reported R², MAE, and RMSE values measure in-sample
+            model fit. The project does not currently implement
+            chronological hold-out or walk-forward validation.
+            Consequently, these values should not be interpreted
+            as independently validated future forecasting accuracy.
+        </p>
+    </div>
+
+    <!-- DASHBOARD -->
+    <div class="ps-section">
+        <h4>📊 Interactive Analytics Dashboard</h4>
+
+        <p>
+            The Streamlit application provides six integrated
+            analytical sections:
+        </p>
+
+        <div class="ps-features-grid">
+
+            <div class="ps-feature">
+                <h5>📌 Overview</h5>
+                <p>
+                    Persistent KPI summaries, latest observations,
+                    forecast estimates, model fit, and automatically
+                    generated analytical insights.
+                </p>
+            </div>
+
+            <div class="ps-feature">
+                <h5>📈 Trend Analysis</h5>
+                <p>
+                    Historical observations, source-specific
+                    markers, fitted regression curves,
+                    prediction bands, and rolling averages.
+                </p>
+            </div>
+
+            <div class="ps-feature">
+                <h5>🔮 Predictions</h5>
+                <p>
+                    Adjustable forecast horizons, model selection,
+                    prediction intervals, comparative estimates,
+                    assumptions, and limitations.
+                </p>
+            </div>
+
+            <div class="ps-feature">
+                <h5>🧪 Model Comparison</h5>
+                <p>
+                    Interactive model-performance comparison
+                    using R², MAE, and RMSE, with explanations
+                    of the evaluation metrics.
+                </p>
+            </div>
+
+            <div class="ps-feature">
+                <h5>🧹 Data Quality</h5>
+                <p>
+                    Observation counts, missing-value checks,
+                    duplicate detection, continuity validation,
+                    calibration offset, and readiness indicators.
+                </p>
+            </div>
+
+            <div class="ps-feature">
+                <h5>📘 Methodology</h5>
+                <p>
+                    Dataset information, preprocessing decisions,
+                    statistical methods, alternative model
+                    considerations, assumptions, and limitations.
+                </p>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- ARCHITECTURE -->
+    <div class="ps-section">
+        <h4>🏛️ System Architecture</h4>
+
+        <div class="ps-architecture">
+
+            <div class="architecture-layer">
+                <strong>Presentation Layer</strong>
+                <span>Streamlit · Interactive Dashboard · Sidebar Controls</span>
+            </div>
+
+            <div class="architecture-layer">
+                <strong>Visualization Layer</strong>
+                <span>Plotly · Matplotlib · Interactive Charts · Forecast Bands</span>
+            </div>
+
+            <div class="architecture-layer">
+                <strong>Analytics & Modeling Layer</strong>
+                <span>Linear Regression · Polynomial Regression · Statistical Metrics · Prediction Intervals</span>
+            </div>
+
+            <div class="architecture-layer">
+                <strong>Data Engineering Layer</strong>
+                <span>Pandas · NumPy · Dataset Validation · Source Calibration · Continuous Time-Series Construction</span>
+            </div>
+
+            <div class="architecture-layer">
+                <strong>Data Layer</strong>
+                <span>EPA Sea-Level Dataset · CSIRO Historical Observations · NOAA Satellite Altimetry</span>
+            </div>
+
+            <div class="architecture-layer">
+                <strong>Quality & Deployment Layer</strong>
+                <span>Pytest · Ruff · Docker · Docker Compose · GitHub Actions Configuration</span>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- ENGINEERING -->
+    <div class="ps-section">
+        <h4>🛡️ Engineering, Quality & Reliability</h4>
+
+        <ul>
+            <li>Modular application architecture separating data loading, statistical analysis, visualization, and dashboard presentation.</li>
+            <li>Typed and documented analytical functions.</li>
+            <li>Centralized data validation and custom data-loading exceptions.</li>
+            <li>Automated tests for data integration, calibration, regression correctness, prediction intervals, and visualization structures.</li>
+            <li>Regression tests for previously identified and corrected implementation bugs.</li>
+            <li>Ruff-based code-quality and linting configuration.</li>
+            <li>Dockerfile and Docker Compose configuration for containerized execution.</li>
+            <li>GitHub Actions CI workflow configuration documented for automated linting, testing, and Docker builds.</li>
+            <li>Runtime dependency separation from development and testing dependencies.</li>
+            <li>Original freeCodeCamp certification solution preserved for compatibility.</li>
+            <li>Documented methodology, release notes, contribution guidance, and known limitations.</li>
+        </ul>
+    </div>
+
+    <!-- TECH STACK -->
+    <div class="ps-section">
+        <h4>⚙️ Technology Stack</h4>
+
+        <div class="ps-tech-pills">
+            <span>Python</span>
+            <span>Pandas</span>
+            <span>NumPy</span>
+            <span>SciPy</span>
+            <span>Matplotlib</span>
+            <span>Plotly</span>
+            <span>Streamlit</span>
+            <span>Statistical Modeling</span>
+            <span>Linear Regression</span>
+            <span>Polynomial Regression</span>
+            <span>Time-Series Analysis</span>
+            <span>pytest</span>
+            <span>Ruff</span>
+            <span>Docker</span>
+            <span>Docker Compose</span>
+            <span>GitHub Actions</span>
+            <span>Git</span>
+            <span>GitHub</span>
+        </div>
+    </div>
+
+    <!-- PROJECT ENGINEERING METADATA -->
+    <div class="ps-section">
+        <h4>🧪 Quality & Project Engineering</h4>
+
+        <ul>
+            <li>35 automated tests documented in the project release.</li>
+            <li>Three principal regression and visualization modules separated into a reusable source package.</li>
+            <li>Six integrated analytical dashboard sections.</li>
+            <li>Two source datasets integrated through an overlap-based calibration methodology.</li>
+            <li>144 continuous yearly observations covering 1880–2023.</li>
+            <li>Dedicated data-quality and model-methodology reporting.</li>
+            <li>Docker-based execution and CI configuration included in the repository documentation.</li>
+        </ul>
+
+        <p>
+            <strong>Verification note:</strong>
+            The repository documents 35 tests as manually verified
+            during development. A fresh native pytest execution,
+            Docker build, and live GitHub Actions run should be
+            confirmed in the target environment before claiming
+            release-level verification.
+        </p>
+    </div>
+
+    <!-- DATA TRANSPARENCY -->
+    <div class="ps-section">
+        <h4>📌 Data, Methodology & Forecasting Transparency</h4>
+
+        <p>
+            The project uses historical scientific observations
+            rather than fabricated climate measurements. The
+            included dataset combines CSIRO and NOAA records
+            distributed through the EPA sea-level dataset.
+        </p>
+
+        <p>
+            Forecasts are statistical extrapolations of historical
+            global-average trends, not physical climate simulations
+            or official climate projections.
+        </p>
+
+        <p>
+            The current implementation focuses on global average
+            sea-level behavior. It does not provide regional coastal
+            forecasts, storm-surge predictions, or independently
+            validated long-range climate scenarios.
+        </p>
+
+        <p>
+            Model uncertainty increases when extrapolating far
+            beyond the historical observation period. The
+            prediction intervals quantify regression uncertainty
+            under the implemented statistical assumptions and
+            do not capture all climate-system uncertainties.
+        </p>
+    </div>
+
+    <!-- LINKS -->
+    <div class="project-links">
+
+        <a href="
+
+<!-- ============ PROJECT: SEA LEVEL INSIGHTS ============ -->
+<article class="project-showcase-card featured scroll-reveal">
+
+    <div class="ps-badges">
+        <span class="ps-badge ps-badge-featured">⭐ Featured Project</span>
+        <span class="ps-badge ps-badge-enterprise">Predictive Analytics System</span>
+        <span class="ps-badge">Scientific Data Analytics</span>
+    </div>
+
+    <h3 class="ps-title">
+        SeaLevel Insights
+    </h3>
+
+    <p class="ps-subtitle">
+        Global Sea-Level Trend Analytics & Forecasting Platform
+    </p>
+
+    <p class="ps-pitch">
+        An interactive scientific data intelligence platform that
+        combines historical climate datasets, advanced data preprocessing,
+        statistical regression modeling, predictive forecasting, and
+        analytical visualization to investigate global sea-level changes
+        from 1880 to 2023.
+
+        Designed to transform historical ocean-level observations into
+        meaningful analytical insights through calibrated data integration,
+        model comparison, uncertainty estimation, and interactive
+        forecasting dashboards.
+    </p>
+
+    <!-- PROJECT METRICS -->
+    <div class="ps-metrics">
+        <div class="ps-metric">
+            <strong>144</strong>
+            <span>Yearly Observations</span>
+        </div>
+        <div class="ps-metric">
+            <strong>2</strong>
+            <span>Regression Models</span>
+        </div>
+        <div class="ps-metric">
+            <strong>1880–2023</strong>
+            <span>Historical Coverage</span>
+        </div>
+        <div class="ps-metric">
+            <strong>95%</strong>
+            <span>Prediction Intervals</span>
+        </div>
+        <div class="ps-metric">
+            <strong>35</strong>
+            <span>Reported Tests</span>
+        </div>
+    </div>
+
+    <!-- OVERVIEW -->
+    <div class="ps-section">
+        <h4>🎯 Project Overview</h4>
+
+        <p>
+            SeaLevel Insights is an end-to-end data analytics and
+            statistical forecasting application developed to investigate
+            long-term global average sea-level trends using historical
+            EPA/CSIRO and NOAA observations.
+
+            The platform integrates historical tide-gauge reconstructions
+            and satellite altimetry measurements into a continuous,
+            calibrated time series covering 1880–2023.
+        </p>
+
+        <p>
+            Beyond historical trend visualization, the system implements
+            statistical regression models, model-performance comparison,
+            analytical prediction intervals, automated insight generation,
+            and interactive forecasting capabilities.
+        </p>
+
+        <p>
+            The application also incorporates data-quality diagnostics
+            and a dedicated methodology section to communicate
+            preprocessing decisions, modeling assumptions, limitations,
+            and statistical findings transparently.
+        </p>
+    </div>
+
+    <!-- CORE FEATURES -->
+    <div class="ps-section">
+        <h4>🚀 Core Features & Capabilities</h4>
+
+        <div class="ps-features-grid">
+
+            <div class="ps-feature">
+                <h5>🌊 Historical Sea-Level Analytics</h5>
+                <p>
+                    Analysis of global average sea-level observations
+                    spanning 1880–2023, combining historical CSIRO
+                    tide-gauge reconstructions and NOAA satellite
+                    altimetry measurements.
+                </p>
+            </div>
+
+            <div class="ps-feature">
+                <h5>🔄 Multi-Source Data Integration</h5>
+                <p>
+                    Integration of CSIRO and NOAA datasets using
+                    overlap-based baseline calibration to eliminate
+                    artificial discontinuities and construct a
+                    continuous historical time series.
+                </p>
+            </div>
+
+            <div class="ps-feature">
+                <h5>🧹 Data Engineering & Quality Validation</h5>
+                <p>
+                    Automated schema validation, missing-value detection,
+                    duplicate-year checks, chronological continuity
+                    verification, source-level observation tracking,
+                    and modeling-readiness assessment.
+                </p>
+            </div>
+
+            <div class="ps-feature">
+                <h5>📈 Statistical Trend Analysis</h5>
+                <p>
+                    Long-term sea-level trend estimation, recent-period
+                    trend analysis, rolling averages, and nonlinear
+                    trend exploration using statistical regression.
+                </p>
+            </div>
+
+            <div class="ps-feature">
+                <h5>🤖 Predictive Regression Modeling</h5>
+                <p>
+                    Implementation of Linear Regression and
+                    Degree-2 Polynomial Regression to analyze
+                    historical sea-level patterns and estimate
+                    future trends.
+                </p>
+            </div>
+
+            <div class="ps-feature">
+                <h5>📊 Model Evaluation & Comparison</h5>
+                <p>
+                    Automated comparison of candidate regression
+                    models using R², Mean Absolute Error (MAE),
+                    and Root Mean Squared Error (RMSE).
+                </p>
+            </div>
+
+            <div class="ps-feature">
+                <h5>📉 Forecast Uncertainty Analysis</h5>
+                <p>
+                    Analytical 95% prediction intervals using
+                    Ordinary Least Squares theory for linear
+                    regression and coefficient covariance
+                    calculations for polynomial regression.
+                </p>
+            </div>
+
+            <div class="ps-feature">
+                <h5>💡 Automated Analytical Insights</h5>
+                <p>
+                    Dynamic generation of plain-language findings
+                    covering total historical rise, long-term
+                    rate of change, and recent acceleration
+                    based on fitted statistical models.
+                </p>
+            </div>
+
+            <div class="ps-feature">
+                <h5>📊 Interactive Visualization Dashboard</h5>
+                <p>
+                    Interactive Plotly charts featuring observed
+                    measurements, regression curves, confidence
+                    bands, forecast regions, rolling averages,
+                    hover interactions, and downloadable charts.
+                </p>
+            </div>
+
+            <div class="ps-feature">
+                <h5>🔮 Dynamic Forecasting Interface</h5>
+                <p>
+                    Adjustable prediction-year selection,
+                    side-by-side model forecasts, prediction
+                    intervals, data coverage information,
+                    and transparent assumptions and limitations.
+                </p>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- DATA ENGINEERING PIPELINE -->
+    <div class="ps-section">
+        <h4>🏗️ Data Engineering & Integration Pipeline</h4>
+
+        <div class="ps-pipeline">
+            <span>CSIRO Historical Data</span>
+            <span class="pipeline-arrow">+</span>
+            <span>NOAA Satellite Data</span>
+            <span class="pipeline-arrow">→</span>
+            <span>Data Validation</span>
+            <span class="pipeline-arrow">→</span>
+            <span>Overlap Calibration</span>
+            <span class="pipeline-arrow">→</span>
+            <span>Continuous Time Series</span>
+            <span class="pipeline-arrow">→</span>
+            <span>Statistical Analysis</span>
+        </div>
+
+        <p>
+            <strong>Data sources:</strong>
+            Historical CSIRO tide-gauge reconstructions and NOAA
+            satellite altimetry observations, distributed through
+            the included EPA sea-level dataset.
+        </p>
+
+        <p>
+            <strong>Calibration methodology:</strong>
+            The overlapping 1993–2013 observations are used to
+            calculate the mean difference between the two data
+            sources. The resulting calibration offset is applied
+            to NOAA measurements before merging the datasets.
+        </p>
+
+        <p>
+            <strong>Verified calibration offset:</strong>
+            Approximately +0.169 inches (mean CSIRO minus NOAA).
+        </p>
+
+        <p>
+            <strong>Final analytical dataset:</strong>
+            144 continuous yearly observations covering 1880–2023,
+            with 134 CSIRO observations and 31 NOAA observations
+            contributing to the integrated dataset.
+        </p>
+    </div>
+
+    <!-- STATISTICAL MODELING -->
+    <div class="ps-section">
+        <h4>🧠 Statistical Modeling & Forecasting Pipeline</h4>
+
+        <div class="ps-pipeline">
+            <span>Historical Observations</span>
+            <span class="pipeline-arrow">→</span>
+            <span>Feature Preparation</span>
+            <span class="pipeline-arrow">→</span>
+            <span>Regression Modeling</span>
+            <span class="pipeline-arrow">→</span>
+            <span>Model Evaluation</span>
+            <span class="pipeline-arrow">→</span>
+            <span>Future Estimation</span>
+            <span class="pipeline-arrow">→</span>
+            <span>Uncertainty Analysis</span>
+        </div>
+
+        <p>
+            <strong>Models implemented:</strong>
+            All-Time Linear Regression, Post-2000 Linear Regression,
+            and Degree-2 Polynomial Regression.
+        </p>
+
+        <p>
+            <strong>Modeling approach:</strong>
+            Linear regression captures the overall historical trend,
+            recent-period regression investigates changes in the
+            more recent record, and polynomial regression captures
+            nonlinear curvature in the historical observations.
+        </p>
+
+        <p>
+            <strong>Evaluation metrics:</strong>
+            R², Mean Absolute Error (MAE), and Root Mean Squared
+            Error (RMSE).
+        </p>
+
+        <p>
+            <strong>Uncertainty estimation:</strong>
+            Analytical 95% prediction intervals using regression
+            uncertainty calculations rather than simulated
+            or bootstrapped intervals.
+        </p>
+    </div>
+
+    <!-- ANALYTICAL RESULTS -->
+    <div class="ps-section">
+        <h4>📊 Historical Analysis & Key Findings</h4>
+
+        <p>
+            Analysis of the integrated historical dataset produced
+            the following findings:
+        </p>
+
+        <div class="ps-features-grid">
+
+            <div class="ps-feature">
+                <h5>10.37 Inches</h5>
+                <p>
+                    Observed total sea-level rise across
+                    the 1880–2023 historical record.
+                </p>
+            </div>
+
+            <div class="ps-feature">
+                <h5>0.80 in/decade</h5>
+                <p>
+                    Estimated long-term linear rate of
+                    sea-level rise.
+                </p>
+            </div>
+
+            <div class="ps-feature">
+                <h5>1.65 in/decade</h5>
+                <p>
+                    Estimated linear rate during the
+                    post-2000 period.
+                </p>
+            </div>
+
+            <div class="ps-feature">
+                <h5>R² ≈ 0.990</h5>
+                <p>
+                    In-sample fit of the Degree-2
+                    Polynomial Regression model.
+                </p>
+            </div>
+
+        </div>
+
+        <p>
+            <strong>Historical trend interpretation:</strong>
+            The estimated post-2000 linear rate is approximately
+            twice the full-history linear rate. The polynomial
+            model captures the curvature observed in the
+            historical dataset.
+        </p>
+
+        <p>
+            <strong>Illustrative forecasting result:</strong>
+            The all-time linear model estimates approximately
+            10.65 inches by 2050, with a 95% prediction interval
+            of approximately 9.57–11.74 inches, relative to
+            the project's 1880 reference level.
+        </p>
+
+        <p>
+            <strong>Evaluation transparency:</strong>
+            Reported R², MAE, and RMSE values measure in-sample
+            model fit. The project does not currently implement
+            chronological hold-out or walk-forward validation.
+            Consequently, these values should not be interpreted
+            as independently validated future forecasting accuracy.
+        </p>
+    </div>
+
+    <!-- DASHBOARD -->
+    <div class="ps-section">
+        <h4>📊 Interactive Analytics Dashboard</h4>
+
+        <p>
+            The Streamlit application provides six integrated
+            analytical sections:
+        </p>
+
+        <div class="ps-features-grid">
+
+            <div class="ps-feature">
+                <h5>📌 Overview</h5>
+                <p>
+                    Persistent KPI summaries, latest observations,
+                    forecast estimates, model fit, and automatically
+                    generated analytical insights.
+                </p>
+            </div>
+
+            <div class="ps-feature">
+                <h5>📈 Trend Analysis</h5>
+                <p>
+                    Historical observations, source-specific
+                    markers, fitted regression curves,
+                    prediction bands, and rolling averages.
+                </p>
+            </div>
+
+            <div class="ps-feature">
+                <h5>🔮 Predictions</h5>
+                <p>
+                    Adjustable forecast horizons, model selection,
+                    prediction intervals, comparative estimates,
+                    assumptions, and limitations.
+                </p>
+            </div>
+
+            <div class="ps-feature">
+                <h5>🧪 Model Comparison</h5>
+                <p>
+                    Interactive model-performance comparison
+                    using R², MAE, and RMSE, with explanations
+                    of the evaluation metrics.
+                </p>
+            </div>
+
+            <div class="ps-feature">
+                <h5>🧹 Data Quality</h5>
+                <p>
+                    Observation counts, missing-value checks,
+                    duplicate detection, continuity validation,
+                    calibration offset, and readiness indicators.
+                </p>
+            </div>
+
+            <div class="ps-feature">
+                <h5>📘 Methodology</h5>
+                <p>
+                    Dataset information, preprocessing decisions,
+                    statistical methods, alternative model
+                    considerations, assumptions, and limitations.
+                </p>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- ARCHITECTURE -->
+    <div class="ps-section">
+        <h4>🏛️ System Architecture</h4>
+
+        <div class="ps-architecture">
+
+            <div class="architecture-layer">
+                <strong>Presentation Layer</strong>
+                <span>Streamlit · Interactive Dashboard · Sidebar Controls</span>
+            </div>
+
+            <div class="architecture-layer">
+                <strong>Visualization Layer</strong>
+                <span>Plotly · Matplotlib · Interactive Charts · Forecast Bands</span>
+            </div>
+
+            <div class="architecture-layer">
+                <strong>Analytics & Modeling Layer</strong>
+                <span>Linear Regression · Polynomial Regression · Statistical Metrics · Prediction Intervals</span>
+            </div>
+
+            <div class="architecture-layer">
+                <strong>Data Engineering Layer</strong>
+                <span>Pandas · NumPy · Dataset Validation · Source Calibration · Continuous Time-Series Construction</span>
+            </div>
+
+            <div class="architecture-layer">
+                <strong>Data Layer</strong>
+                <span>EPA Sea-Level Dataset · CSIRO Historical Observations · NOAA Satellite Altimetry</span>
+            </div>
+
+            <div class="architecture-layer">
+                <strong>Quality & Deployment Layer</strong>
+                <span>Pytest · Ruff · Docker · Docker Compose · GitHub Actions Configuration</span>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- ENGINEERING -->
+    <div class="ps-section">
+        <h4>🛡️ Engineering, Quality & Reliability</h4>
+
+        <ul>
+            <li>Modular application architecture separating data loading, statistical analysis, visualization, and dashboard presentation.</li>
+            <li>Typed and documented analytical functions.</li>
+            <li>Centralized data validation and custom data-loading exceptions.</li>
+            <li>Automated tests for data integration, calibration, regression correctness, prediction intervals, and visualization structures.</li>
+            <li>Regression tests for previously identified and corrected implementation bugs.</li>
+            <li>Ruff-based code-quality and linting configuration.</li>
+            <li>Dockerfile and Docker Compose configuration for containerized execution.</li>
+            <li>GitHub Actions CI workflow configuration documented for automated linting, testing, and Docker builds.</li>
+            <li>Runtime dependency separation from development and testing dependencies.</li>
+            <li>Original freeCodeCamp certification solution preserved for compatibility.</li>
+            <li>Documented methodology, release notes, contribution guidance, and known limitations.</li>
+        </ul>
+    </div>
+
+    <!-- TECH STACK -->
+    <div class="ps-section">
+        <h4>⚙️ Technology Stack</h4>
+
+        <div class="ps-tech-pills">
+            <span>Python</span>
+            <span>Pandas</span>
+            <span>NumPy</span>
+            <span>SciPy</span>
+            <span>Matplotlib</span>
+            <span>Plotly</span>
+            <span>Streamlit</span>
+            <span>Statistical Modeling</span>
+            <span>Linear Regression</span>
+            <span>Polynomial Regression</span>
+            <span>Time-Series Analysis</span>
+            <span>pytest</span>
+            <span>Ruff</span>
+            <span>Docker</span>
+            <span>Docker Compose</span>
+            <span>GitHub Actions</span>
+            <span>Git</span>
+            <span>GitHub</span>
+        </div>
+    </div>
+
+    <!-- PROJECT ENGINEERING METADATA -->
+    <div class="ps-section">
+        <h4>🧪 Quality & Project Engineering</h4>
+
+        <ul>
+            <li>35 automated tests documented in the project release.</li>
+            <li>Three principal regression and visualization modules separated into a reusable source package.</li>
+            <li>Six integrated analytical dashboard sections.</li>
+            <li>Two source datasets integrated through an overlap-based calibration methodology.</li>
+            <li>144 continuous yearly observations covering 1880–2023.</li>
+            <li>Dedicated data-quality and model-methodology reporting.</li>
+            <li>Docker-based execution and CI configuration included in the repository documentation.</li>
+        </ul>
+
+        <p>
+            <strong>Verification note:</strong>
+            The repository documents 35 tests as manually verified
+            during development. A fresh native pytest execution,
+            Docker build, and live GitHub Actions run should be
+            confirmed in the target environment before claiming
+            release-level verification.
+        </p>
+    </div>
+
+    <!-- DATA TRANSPARENCY -->
+    <div class="ps-section">
+        <h4>📌 Data, Methodology & Forecasting Transparency</h4>
+
+        <p>
+            The project uses historical scientific observations
+            rather than fabricated climate measurements. The
+            included dataset combines CSIRO and NOAA records
+            distributed through the EPA sea-level dataset.
+        </p>
+
+        <p>
+            Forecasts are statistical extrapolations of historical
+            global-average trends, not physical climate simulations
+            or official climate projections.
+        </p>
+
+        <p>
+            The current implementation focuses on global average
+            sea-level behavior. It does not provide regional coastal
+            forecasts, storm-surge predictions, or independently
+            validated long-range climate scenarios.
+        </p>
+
+        <p>
+            Model uncertainty increases when extrapolating far
+            beyond the historical observation period. The
+            prediction intervals quantify regression uncertainty
+            under the implemented statistical assumptions and
+            do not capture all climate-system uncertainties.
+        </p>
+    </div>
+
+    <!-- LINKS -->
+    <div class="project-links">
+
+        <a href="#" target="_blank" rel="noopener noreferrer"
+           class="project-link">
+            <i class="fab fa-github"></i> GitHub Repository
+        </a>
+
+        <a href="#" target="_blank" rel="noopener noreferrer"
+           class="project-link">
+            <i class="fas fa-external-link-alt"></i> Live Demo
+        </a>
+
+    </div>
+
+</article>
+
+
+<!-- ============ PROJECT: SMART LEARNING MONITOR ============ -->
+<article class="project-showcase-card featured scroll-reveal">
+
+    <div class="ps-badges">
+        <span class="ps-badge ps-badge-featured">⭐ Featured Project</span>
+        <span class="ps-badge ps-badge-enterprise">Predictive ML System</span>
+        <span class="ps-badge">EdTech Analytics</span>
+    </div>
+
+    <h3 class="ps-title">
+        Smart Learning Monitor
+    </h3>
+
+    <p class="ps-subtitle">
+        Smart Student Learning Monitoring System — ML Edition
+    </p>
+
+    <p class="ps-pitch">
+        An AI-assisted educational intelligence platform that combines
+        student progress monitoring, predictive learning-risk analysis,
+        teacher analytics, and model evaluation into one integrated system.
+        Designed to help educators understand learning patterns, identify
+        students who may need additional support, and make more informed,
+        data-driven academic decisions.
+    </p>
+
+    <!-- PROJECT METRICS -->
+    <div class="ps-metrics">
+        <div class="ps-metric">
+            <strong>22</strong>
+            <span>ML Features</span>
+        </div>
+        <div class="ps-metric">
+            <strong>3</strong>
+            <span>Models Compared</span>
+        </div>
+        <div class="ps-metric">
+            <strong>97.5%</strong>
+            <span>ROC-AUC*</span>
+        </div>
+        <div class="ps-metric">
+            <strong>92.3%</strong>
+            <span>Risk Recall*</span>
+        </div>
+        <div class="ps-metric">
+            <strong>1,100+</strong>
+            <span>Reported Tests</span>
+        </div>
+    </div>
+
+    <!-- OVERVIEW -->
+    <div class="ps-section">
+        <h4>🎯 Project Overview</h4>
+        <p>
+            Smart Learning Monitor brings together student-facing learning
+            tools and teacher-facing academic intelligence. The platform
+            supports student activity tracking, quiz performance analysis,
+            learning progress history, classroom insights, and machine
+            learning-based risk assessment.
+        </p>
+        <p>
+            Beyond the application experience, it includes an ML Intelligence
+            Lab for evaluating model performance, inspecting prediction
+            quality, monitoring data drift, and checking model artifact
+            integrity.
+        </p>
+    </div>
+
+    <!-- CORE FEATURES -->
+    <div class="ps-section">
+        <h4>🚀 Core Features & Capabilities</h4>
+
+        <div class="ps-features-grid">
+
+            <div class="ps-feature">
+                <h5>🎓 Student Learning Portal</h5>
+                <p>
+                    Student dashboard with learning activity, quizzes,
+                    performance history, progress tracking, doubt
+                    submission, and data exports.
+                </p>
+            </div>
+
+            <div class="ps-feature">
+                <h5>👩‍🏫 Teacher Analytics Dashboard</h5>
+                <p>
+                    Topic-level performance insights, question analytics,
+                    class-level monitoring, and student learning patterns
+                    to support evidence-based teaching decisions.
+                </p>
+            </div>
+
+            <div class="ps-feature">
+                <h5>🤖 Predictive Learning-Risk Analysis</h5>
+                <p>
+                    Machine learning pipeline using 22 engineered features
+                    to identify potential learning-risk patterns and
+                    support early intervention.
+                </p>
+            </div>
+
+            <div class="ps-feature">
+                <h5>📊 Model Evaluation & Comparison</h5>
+                <p>
+                    Comparison of Logistic Regression, Random Forest,
+                    and Gradient Boosting, with a StandardScaler +
+                    Logistic Regression pipeline selected.
+                </p>
+            </div>
+
+            <div class="ps-feature">
+                <h5>🔬 ML Intelligence Lab</h5>
+                <p>
+                    Model evaluation, confusion matrix, ROC and
+                    precision-recall analysis, feature importance,
+                    data-quality checks, and model artifact integrity.
+                </p>
+            </div>
+
+            <div class="ps-feature">
+                <h5>📉 Data Drift Monitoring</h5>
+                <p>
+                    Population Stability Index (PSI) monitoring and
+                    data-quality diagnostics to help identify changes
+                    in incoming data distributions.
+                </p>
+            </div>
+
+            <div class="ps-feature">
+                <h5>📈 Learning Analytics</h5>
+                <p>
+                    Student progress history, quiz performance,
+                    topic-level analysis, and classroom insights
+                    through interactive visualizations.
+                </p>
+            </div>
+
+            <div class="ps-feature">
+                <h5>🔐 Privacy-Aware Application</h5>
+                <p>
+                    Role-based access, password hashing, secure
+                    session controls, cohort suppression, and
+                    protected data exports.
+                </p>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- ML PIPELINE -->
+    <div class="ps-section">
+        <h4>🧠 Machine Learning Pipeline</h4>
+
+        <div class="ps-pipeline">
+            <span>Student Learning Data</span>
+            <span class="pipeline-arrow">→</span>
+            <span>Feature Engineering</span>
+            <span class="pipeline-arrow">→</span>
+            <span>Data Preprocessing</span>
+            <span class="pipeline-arrow">→</span>
+            <span>Model Comparison</span>
+            <span class="pipeline-arrow">→</span>
+            <span>Risk Prediction</span>
+            <span class="pipeline-arrow">→</span>
+            <span>Evaluation & Monitoring</span>
+        </div>
+
+        <p>
+            <strong>Models evaluated:</strong>
+            Logistic Regression, Random Forest, and Gradient Boosting.
+        </p>
+
+        <p>
+            <strong>Selected pipeline:</strong>
+            StandardScaler + Logistic Regression.
+        </p>
+
+        <p>
+            <strong>Evaluation metrics:</strong>
+            Accuracy, Recall, F1-score, ROC-AUC, confusion matrix,
+            ROC curve, and precision-recall analysis.
+        </p>
+    </div>
+
+    <!-- MODEL RESULTS -->
+    <div class="ps-section">
+        <h4>📊 Model Evaluation Results</h4>
+
+        <p>
+            On the reported synthetic hold-out evaluation set of
+            280 records, the selected model achieved:
+        </p>
+
+        <div class="ps-features-grid">
+            <div class="ps-feature">
+                <h5>91.8%</h5>
+                <p>Accuracy</p>
+            </div>
+            <div class="ps-feature">
+                <h5>92.3%</h5>
+                <p>Recall</p>
+            </div>
+            <div class="ps-feature">
+                <h5>89.3%</h5>
+                <p>F1-score</p>
+            </div>
+            <div class="ps-feature">
+                <h5>97.5%</h5>
+                <p>ROC-AUC</p>
+            </div>
+        </div>
+
+        <p>
+            <strong>Evaluation transparency:</strong>
+            These results are from synthetic data and should not be
+            interpreted as validated real-world student-risk prediction
+            performance. A leakage and train-serving consistency caveat
+            was identified during the project review and requires
+            resolution and revalidation before making real-world
+            performance claims.
+        </p>
+    </div>
+
+    <!-- ARCHITECTURE -->
+    <div class="ps-section">
+        <h4>🏗️ System Architecture</h4>
+
+        <div class="ps-architecture">
+            <div class="architecture-layer">
+                <strong>Presentation Layer</strong>
+                <span>Flask · Jinja2 · HTML · CSS · JavaScript · Chart.js</span>
+            </div>
+            <div class="architecture-layer">
+                <strong>Application Layer</strong>
+                <span>Student Portal · Teacher Portal · Analytics · ML Lab</span>
+            </div>
+            <div class="architecture-layer">
+                <strong>Data & Persistence Layer</strong>
+                <span>SQLAlchemy · SQLite · PostgreSQL Preparation · Alembic</span>
+            </div>
+            <div class="architecture-layer">
+                <strong>Intelligence Layer</strong>
+                <span>Pandas · NumPy · Scikit-learn · Joblib</span>
+            </div>
+            <div class="architecture-layer">
+                <strong>Quality & Deployment Layer</strong>
+                <span>Pytest · GitHub Actions Preparation · Gunicorn · Render/Neon Preparation</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- ENGINEERING -->
+    <div class="ps-section">
+        <h4>🛡️ Engineering, Security & Reliability</h4>
+
+        <ul>
+            <li>Role-based access control and protected application routes.</li>
+            <li>CSRF protection and password hashing.</li>
+            <li>Rate limiting and secure cookie configuration.</li>
+            <li>Content Security Policy and Subresource Integrity protections.</li>
+            <li>SQLAlchemy-based parameterized database access.</li>
+            <li>CSV injection protection for exported data.</li>
+            <li>Cohort suppression to support privacy-aware analytics.</li>
+            <li>Model artifact integrity checks and data-quality monitoring.</li>
+            <li>Automated test suite and documented deployment preparation.</li>
+        </ul>
+    </div>
+
+    <!-- TECH STACK -->
+    <div class="ps-section">
+        <h4>⚙️ Technology Stack</h4>
+
+        <div class="ps-tech-pills">
+            <span>Python</span>
+            <span>Flask</span>
+            <span>SQLAlchemy</span>
+            <span>SQLite</span>
+            <span>PostgreSQL</span>
+            <span>Alembic</span>
+            <span>Pandas</span>
+            <span>NumPy</span>
+            <span>Scikit-learn</span>
+            <span>Joblib</span>
+            <span>Chart.js</span>
+            <span>JavaScript</span>
+            <span>HTML5</span>
+            <span>CSS3</span>
+            <span>Pytest</span>
+            <span>Gunicorn</span>
+            <span>GitHub Actions</span>
+        </div>
+    </div>
+
+    <!-- PROJECT ENGINEERING METADATA -->
+    <div class="ps-section">
+        <h4>🧪 Quality & Project Engineering</h4>
+        <ul>
+            <li>169 repository files documented in the project review.</li>
+            <li>24 test modules.</li>
+            <li>24 documentation files.</li>
+            <li>More than 1,100 tests reported by the project, pending independent execution and verification.</li>
+            <li>10 implementation phases documented in the project history.</li>
+        </ul>
+    </div>
+
+    <!-- DATA TRANSPARENCY -->
+    <div class="ps-section">
+        <h4>📌 Data & Model Transparency</h4>
+        <p>
+            The current ML evaluation uses synthetic data. Its performance
+            metrics are experimental and are not evidence of validated
+            educational outcomes. Real-world deployment would require
+            independently collected, consented student data, leakage-free
+            validation, and careful assessment of fairness, privacy,
+            and model reliability.
+        </p>
+    </div>
+
+    <!-- LINKS -->
+    <div class="project-links">
+        <a href="https://mainvenvpsdsealevelpredictor-dvjyxpjyzd9nge9euo3cdt.streamlit.app/" target="_blank" rel="noopener noreferrer"
+           class="project-link">
+            <i class="fab fa-github"></i> GitHub Repository
+        </a>
+
+        <a href="#" target="_blank" rel="noopener noreferrer"
+           class="project-link">
+            <i class="fas fa-external-link-alt"></i> Live Demo
+        </a>
+    </div>
+
+</article>
 <!-- ==================== CERTIFICATIONS SECTION ==================== -->
 <section id="certifications" class="container">
     <h2 class="section-title scroll-reveal">Certifications</h2>
